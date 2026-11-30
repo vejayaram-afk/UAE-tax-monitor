@@ -2554,7 +2554,7 @@
     ],
     "published": "2026-11-04T02:16:56+00:00",
     "first_seen": "2026-11-04T13:50:33.614211+00:00",
-    "last_seen": "2026-11-20T14:57:34.284894+00:00",
+    "last_seen": "2026-11-30T18:28:25.042022+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -2753,7 +2753,7 @@
     ],
     "published": "2026-11-03T08:00:00+00:00",
     "first_seen": "2026-11-06T13:48:29.946194+00:00",
-    "last_seen": "2026-11-27T16:13:56.959068+00:00",
+    "last_seen": "2026-11-30T18:28:28.604292+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -3168,7 +3168,7 @@
     ],
     "published": "2026-11-11T05:51:55+00:00",
     "first_seen": "2026-11-11T13:38:26.071323+00:00",
-    "last_seen": "2026-11-27T16:13:56.959077+00:00",
+    "last_seen": "2026-11-30T18:28:28.604301+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -3367,7 +3367,7 @@
     ],
     "published": "2026-11-11T10:02:57+00:00",
     "first_seen": "2026-11-16T14:54:30.171905+00:00",
-    "last_seen": "2026-11-17T15:33:04.395331+00:00",
+    "last_seen": "2026-11-30T18:28:23.336162+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -3691,7 +3691,7 @@
     ],
     "published": null,
     "first_seen": "2026-11-19T15:19:30.739335+00:00",
-    "last_seen": "2026-11-27T16:13:32.539317+00:00",
+    "last_seen": "2026-11-30T18:28:05.113740+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -3871,7 +3871,7 @@
     ],
     "published": null,
     "first_seen": "2026-11-20T14:57:15.035443+00:00",
-    "last_seen": "2026-11-27T16:13:32.539311+00:00",
+    "last_seen": "2026-11-30T18:28:05.113735+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -4646,7 +4646,7 @@
     ],
     "published": "2026-11-24T01:35:00+00:00",
     "first_seen": "2026-11-24T17:00:54.479166+00:00",
-    "last_seen": "2026-11-27T16:13:52.974909+00:00",
+    "last_seen": "2026-11-30T18:28:25.042112+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4682,7 +4682,7 @@
     ],
     "published": "2026-11-24T14:19:31+00:00",
     "first_seen": "2026-11-24T17:00:54.479218+00:00",
-    "last_seen": "2026-11-27T16:13:52.974918+00:00",
+    "last_seen": "2026-11-30T18:28:25.042117+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4701,7 +4701,7 @@
     ],
     "published": "2026-11-24T04:04:46+00:00",
     "first_seen": "2026-11-24T17:00:56.272885+00:00",
-    "last_seen": "2026-11-25T16:51:48.957354+00:00",
+    "last_seen": "2026-11-30T18:28:26.788943+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4755,7 +4755,7 @@
     ],
     "published": "2026-11-25T10:54:49+00:00",
     "first_seen": "2026-11-25T16:51:40.017943+00:00",
-    "last_seen": "2026-11-27T16:13:55.003767+00:00",
+    "last_seen": "2026-11-30T18:28:26.788938+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4828,7 +4828,7 @@
     ],
     "published": "2026-11-25T06:01:43+00:00",
     "first_seen": "2026-11-25T16:51:45.478679+00:00",
-    "last_seen": "2026-11-25T16:51:45.478681+00:00",
+    "last_seen": "2026-11-30T18:28:23.336170+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4936,7 +4936,7 @@
     ],
     "published": "2026-11-25T01:05:00+00:00",
     "first_seen": "2026-11-25T16:51:50.700589+00:00",
-    "last_seen": "2026-11-27T16:13:56.959098+00:00",
+    "last_seen": "2026-11-30T18:28:28.604346+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4954,7 +4954,7 @@
     ],
     "published": "2026-11-26T10:17:28+00:00",
     "first_seen": "2026-11-26T16:28:26.433728+00:00",
-    "last_seen": "2026-11-27T16:13:47.330022+00:00",
+    "last_seen": "2026-11-30T18:28:23.336242+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -4972,7 +4972,7 @@
     ],
     "published": "2026-11-26T11:19:12+00:00",
     "first_seen": "2026-11-26T16:28:26.433784+00:00",
-    "last_seen": "2026-11-27T16:13:55.003794+00:00",
+    "last_seen": "2026-11-30T18:28:26.788971+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5009,7 +5009,7 @@
     ],
     "published": "2026-11-26T07:13:48+00:00",
     "first_seen": "2026-11-26T16:28:30.018450+00:00",
-    "last_seen": "2026-11-27T16:13:49.210194+00:00",
+    "last_seen": "2026-11-30T18:28:21.520719+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5027,7 +5027,7 @@
     ],
     "published": "2026-11-26T08:13:07+00:00",
     "first_seen": "2026-11-26T16:28:31.830901+00:00",
-    "last_seen": "2026-11-27T16:13:51.103810+00:00",
+    "last_seen": "2026-11-30T18:28:23.336249+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5045,7 +5045,7 @@
     ],
     "published": "2026-11-26T07:52:10+00:00",
     "first_seen": "2026-11-26T16:28:31.830924+00:00",
-    "last_seen": "2026-11-27T16:13:51.103814+00:00",
+    "last_seen": "2026-11-30T18:28:23.336252+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5063,7 +5063,7 @@
     ],
     "published": null,
     "first_seen": "2026-11-27T16:13:32.539271+00:00",
-    "last_seen": "2026-11-27T16:13:32.539290+00:00",
+    "last_seen": "2026-11-30T18:28:05.113708+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -5081,7 +5081,7 @@
     ],
     "published": "2026-11-26T06:59:45+00:00",
     "first_seen": "2026-11-27T16:13:45.451703+00:00",
-    "last_seen": "2026-11-27T16:13:47.330014+00:00",
+    "last_seen": "2026-11-30T18:28:23.336210+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5099,7 +5099,7 @@
     ],
     "published": "2026-11-27T08:02:06+00:00",
     "first_seen": "2026-11-27T16:13:45.451751+00:00",
-    "last_seen": "2026-11-27T16:13:51.103698+00:00",
+    "last_seen": "2026-11-30T18:28:23.336154+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5117,7 +5117,7 @@
     ],
     "published": "2026-11-27T13:29:04+00:00",
     "first_seen": "2026-11-27T16:13:45.451784+00:00",
-    "last_seen": "2026-11-27T16:13:45.451786+00:00",
+    "last_seen": "2026-11-30T18:28:18.032341+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5135,7 +5135,7 @@
     ],
     "published": "2026-11-27T03:07:00+00:00",
     "first_seen": "2026-11-27T16:13:45.451822+00:00",
-    "last_seen": "2026-11-27T16:13:51.103771+00:00",
+    "last_seen": "2026-11-30T18:28:23.336239+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5154,7 +5154,7 @@
     ],
     "published": "2026-11-27T10:08:52+00:00",
     "first_seen": "2026-11-27T16:13:47.330070+00:00",
-    "last_seen": "2026-11-27T16:13:51.103716+00:00",
+    "last_seen": "2026-11-30T18:28:23.336166+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5190,7 +5190,7 @@
     ],
     "published": "2026-11-27T08:53:11+00:00",
     "first_seen": "2026-11-27T16:13:51.103799+00:00",
-    "last_seen": "2026-11-27T16:13:51.103801+00:00",
+    "last_seen": "2026-11-30T18:28:23.336245+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5226,7 +5226,277 @@
     ],
     "published": "2026-11-27T02:18:50+00:00",
     "first_seen": "2026-11-27T16:13:55.003836+00:00",
-    "last_seen": "2026-11-27T16:13:55.003838+00:00",
+    "last_seen": "2026-11-30T18:28:26.788977+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "7b1448fcf2fe175f": {
+    "id": "7b1448fcf2fe175f",
+    "title_key": "c12fad2b64c93d0d",
+    "title": "Gulf Tax Insight - October 2026 - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNHh0WUhmeUkxMjBEVzJCNkd6RnJJR0NkcEpDQW43dm9zNHB1VHZEekh1V2hGbDBHaTdZNUhjZnRYNDJSR3EwUWF5UHB0aDN1SlJjU1JRMFdZQi1aZlRSdUpVYjhMb0ZDb3FwZUVFRlVuUlcyVnA3dUNlNnZiZk9JUUpQVy02SUxPQ3FGQnlLbVljYVlBX3pJ?oc=5",
+    "summary": "Gulf Tax Insight - October 2026 Legal 500",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-11-30T16:41:15+00:00",
+    "first_seen": "2026-11-30T18:28:18.032270+00:00",
+    "last_seen": "2026-11-30T18:28:26.788947+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "2e96d997cf84eed7": {
+    "id": "2e96d997cf84eed7",
+    "title_key": "3a0775c02f0d0ddf",
+    "title": "How to Make a Voluntary Disclosure in UAE 2026: A Finance Team's Plan and Budget - Global Advisory Experts",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGE0WVZRbDFjM0NXbVVQWWZsclNmS2xCcjkwcml5eTkyVVFQT2w4dlVxSzUzbml0LWdpYXRLeEN6Y3paTEpXRjhsaExkWm5WdTBVVVZGWTV0b09idHpBRkhYSk54VFlIZjZNQ29meENwU3FyMU13cE9qemVkOVJjVGFLTGJfdHVNU3Q1VFpVUS1QZy1kOFB0SUluZjA3OUk?oc=5",
+    "summary": "How to Make a Voluntary Disclosure in UAE 2026: A Finance Team's Plan and Budget Global Advisory Experts",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "IFRS / Reporting"
+    ],
+    "published": "2026-11-29T13:29:27+00:00",
+    "first_seen": "2026-11-30T18:28:18.032304+00:00",
+    "last_seen": "2026-11-30T18:28:26.788968+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "7a74aae52ac9ea4a": {
+    "id": "7a74aae52ac9ea4a",
+    "title_key": "e031cf0fa40392a2",
+    "title": "UAE Pillar Two Registration Deadline Fast Approaching - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmNwOFc1OHd1bUJGX2xQZld2MHlvMW82YTg2MHlrUjFWTXZOYXFzODdSa3I2ZUFZUFNVcnF3SmFYaS1ZcWd3cmdYMmkyMGRReGpTT3pwTF8tU3U5Q3ItdEdUVjBCUmF5Rkd0Wl9pN0JHOC0tay03aVhnaWs1WmdqZE9XREp4NjVrbHY2M2VUazVSWVFuQmhqV01QUjVKcmJSV0o1a0tFSG5KSXdUa3FKcmhsVWROd1E?oc=5",
+    "summary": "UAE Pillar Two Registration Deadline Fast Approaching Legal 500",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-11-30T16:41:15+00:00",
+    "first_seen": "2026-11-30T18:28:18.032330+00:00",
+    "last_seen": "2026-11-30T18:28:26.788930+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "73257f17971c570e": {
+    "id": "73257f17971c570e",
+    "title_key": "1cdb423ea4b8834a",
+    "title": "UAE VAT: Foreign Businesses May Need To Revisit Their Fixed Establishment Position - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ3BEYW1RdmtTZXdna0FBUnpwVmpUcEJmRUp1ZzBOSUd5aV9aaUFQUzNaSmRRTDJSa0xFalYyWFYwdVZXTUdiWENKV1RVdmVVeHBLeGtiT3V1SHNLcUZ4V1hRVHFycUU4UGRBbnFZNGNoZ0duNzVMWTlEQWt4S2dMcElWd2YwZTh5d1V3blVoQmZ0Mnp5M1ZwdmFWOVg2V0hkNm9ZX3BhS2sxaUF1OUQ0YTlwaklnb0x4RW84YjUzM19idlJRWHRHQXVCV2x0NGdaTEdqM3l4bE5GZkE5YURMTEFZMjdjUXViX292ejE3ZUJSeWc?oc=5",
+    "summary": "UAE VAT: Foreign Businesses May Need To Revisit Their Fixed Establishment Position Legal 500",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "VAT"
+    ],
+    "published": "2026-11-30T16:41:15+00:00",
+    "first_seen": "2026-11-30T18:28:19.783448+00:00",
+    "last_seen": "2026-11-30T18:28:19.783450+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "fd1943d50e0bda55": {
+    "id": "fd1943d50e0bda55",
+    "title_key": "d856fd775fbec247",
+    "title": "Free Zone vs Mainland UAE 2026: The First-Year Operations and Compliance Calendar - Global Advisory Experts",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzQ3ZEJfU1I1dTdmaE8xUllZYmVBdTZIOW5BdnlwLTJJU0Z2WnFKSEJKdFh1b1lWUzhqMkhjckRzN0REOUxWbXVGejQ2ZFduRTIwWXA2V3hzYTBXR1BrMXlLTkktaUZyeGxwb3dqc0J2VXFscGhneUVfUVltSXg4a0s1RU5qWktHT2JVc1BTSEVlOV8zN1lfcTFJcUVfYTZJR2c?oc=5",
+    "summary": "Free Zone vs Mainland UAE 2026: The First-Year Operations and Compliance Calendar Global Advisory Experts",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-11-28T15:49:12+00:00",
+    "first_seen": "2026-11-30T18:28:19.783483+00:00",
+    "last_seen": "2026-11-30T18:28:26.788950+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "101b8af19f9a8de0": {
+    "id": "101b8af19f9a8de0",
+    "title_key": "a68e4e25ecb1dc6a",
+    "title": "UAE VAT Registration for Indian Companies and Indian-Owned UAE Businesses: A Practitioner's Guide - TaxCorp AI",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSkNFQTdmdDE0QTBnUGQtYnhZUGNZNFhPbG9MNXNCOVZqU2ltMzFqc0tnVVpKMDktWFFEU2VocUFXR2xrTVZ1aWI5RVV0UWxXaDZNbHM5SmQwQnJtMmxTTHFlX3RyWDJRcFVidXdIazQzMjVlRnl6QVRKQU5aUE5BS0xuOU1VTVNCYnRLcklkSlE1cUJ1ci1BSXJMSWZGbTRsRktxNkZPQjM?oc=5",
+    "summary": "UAE VAT Registration for Indian Companies and Indian-Owned UAE Businesses: A Practitioner's Guide TaxCorp AI",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "VAT"
+    ],
+    "published": "2026-11-29T14:38:19+00:00",
+    "first_seen": "2026-11-30T18:28:19.783508+00:00",
+    "last_seen": "2026-11-30T18:28:19.783510+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "977966471b25e552": {
+    "id": "977966471b25e552",
+    "title_key": "600a53faedca1d70",
+    "title": "How to set up an investment advisory firm in UAE 2026 | GAE - Global Advisory Experts",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTB2djdOcVJ6VktSdHN2YmJBTnBocU05eWZiWV9YTXVuVl9tbkJiZHBvUnhzeXZ5YVU1eHZONUUta09DNUQ0dlZqb2djdG1id3gwYXRrOUdMVmI5bmhsOTVUaGgyRUI1QnNobEk2VGhjWUxOeDVoeVlJZ1U2SnNMbVVPMWdHTlQ4dERJTTNQUUpOclV3Q1VMSFJn?oc=5",
+    "summary": "How to set up an investment advisory firm in UAE 2026 | GAE Global Advisory Experts",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-11-27T11:29:03+00:00",
+    "first_seen": "2026-11-30T18:28:19.783555+00:00",
+    "last_seen": "2026-11-30T18:28:26.788974+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "41bff8d47df4e56e": {
+    "id": "41bff8d47df4e56e",
+    "title_key": "8355adb7ad422205",
+    "title": "November 30 ITR Deadline Looms, Are You Among Taxpayers Covered Under Transfer Pricing Rules? - A2Z Taxcorp LLP",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVdZYXFpdW8tTzVvMU5OTjVYdk43b2VuMV9GV1VCTWx5aW9RTVd5dzc4Y2lSY3FGdy1RaWdxTkRvUHI5X1hZQW5QRHZwVmhFeXJsSFlCVnNGQWNoM2xOYnFYbnI5VXlyX01JUHhsMkFrZ3pjWTBUQVJjeDdUMW5JTm5ZekJfLTNwSHI3dlVrTm1GRlFWUEdBNDlRUDlmQ1g4Z3ZrTUtzSkVwSWM0d3lXVmRWUjY5dw?oc=5",
+    "summary": "November 30 ITR Deadline Looms, Are You Among Taxpayers Covered Under Transfer Pricing Rules? A2Z Taxcorp LLP",
+    "source": "News — UAE Transfer Pricing",
+    "authority": "news",
+    "categories": [
+      "Transfer Pricing"
+    ],
+    "published": "2026-11-28T13:15:20+00:00",
+    "first_seen": "2026-11-30T18:28:21.520776+00:00",
+    "last_seen": "2026-11-30T18:28:21.520778+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "b67a1701015e49cb": {
+    "id": "b67a1701015e49cb",
+    "title_key": "50498f59a5c8a2a7",
+    "title": "Ivalua on the Supply Chain Risk of E-Invoicing Mandates - Supply Chain Digital",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGpGM29BRkVHd2NJN3RPV1p3MERSVnVDcDBMVGhvOEZ0ajVtSURuNDMxQmV4X1Q0SjlVU2xFaEJubkFWLVI1b3gwNWlVVjlXeEV3dlc0bjVvTFl1Q0FCMUVDVHN4Sk9XTHBsRXZuSjlwbXh5N1RwRDZOSDlESTRUUnhXMTRiUUZyOGJqWHZSeFBwTWVr?oc=5",
+    "summary": "Ivalua on the Supply Chain Risk of E-Invoicing Mandates Supply Chain Digital",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-11-30T08:30:01+00:00",
+    "first_seen": "2026-11-30T18:28:23.336201+00:00",
+    "last_seen": "2026-11-30T18:28:23.336202+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "4b39580aeb56def0": {
+    "id": "4b39580aeb56def0",
+    "title_key": "5adf015a7cc96a12",
+    "title": "UK Commercial Payments Bill and E-Invoicing: How Procurement Teams Can Prepare - EME Outlook Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGliOGpCSzVFOC1tREFNWWo3UDVKc0d3bEVzTTRPZ0J2SHFaRUI3dlQ5U1A4QlY3cDhiNDQzb0E0U1MydG5aMEc4THJPYUhGLTFTZWtLTTFkZmNpZDNTQVBPU0ZNek5XRGZmSmctREZvYXdBdzNyaE94MUJyRksyLWQyaTFmZnVYcHdGclFhTVo2UUI3VVlMMmNkVm5QWkZXX2NCaGNmV1U0c2dtbDloOEN0YkhBckFjMjFUbEhwYWp1Z2c?oc=5",
+    "summary": "UK Commercial Payments Bill and E-Invoicing: How Procurement Teams Can Prepare EME Outlook Magazine",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-11-30T09:23:04+00:00",
+    "first_seen": "2026-11-30T18:28:23.336231+00:00",
+    "last_seen": "2026-11-30T18:28:23.336233+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "fc74cf7f5c9759d0": {
+    "id": "fc74cf7f5c9759d0",
+    "title_key": "6785f9907c817038",
+    "title": "HM Treasury Opens Consultation on IFRS 18 Financial Statement Disclosure in Public Sector Reporting - CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjRlTU1Cakh6ajV5NkxCeUV4aGNSN0MxWEpFNkRIMG1oaHVYdkJWLWd1UFJFR3ljZjdpdDM1WkJicDdkZzVid3JFblc5OGZnajBSczFTdmFwemJnUlVIb2VjV05pRlA1bEZKZm9jODV3MFU3a21udGVHYVZZTGJ1MVBQclpJYmhkeXZ4YmhYcVloU2E1TVUyZFJndGV0Q2xDUUJfNmYzcjhKcFEzSGc0?oc=5",
+    "summary": "HM Treasury Opens Consultation on IFRS 18 Financial Statement Disclosure in Public Sector Reporting CASRAI",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "IFRS / Reporting"
+    ],
+    "published": "2026-11-28T23:57:58+00:00",
+    "first_seen": "2026-11-30T18:28:25.042073+00:00",
+    "last_seen": "2026-11-30T18:28:25.042075+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "95741141903bac63": {
+    "id": "95741141903bac63",
+    "title_key": "93e4b4522859e74a",
+    "title": "UK Treasury Opens Consultation on Adopting IFRS 18 Financial Statement Standards for Public Sector Bodies - CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWNNbW1FTVdGQjBRNUZyQnJjTEZ1eF9XcHNYdk03NDAtWUE3NzF5QWhSU1dZejJON3RrY2dJYUtCLTJMVDVVUjNFMGxGSFkzRHJZZVd2M0dodm83UDJLWXVfZndReTc5U1BhWlBoTG1ZSTdma1IycXhqTUlobVVOaG52MWNHNjEzaVJFdHN5eUljbXB6ZzRmQ3hSZw?oc=5",
+    "summary": "UK Treasury Opens Consultation on Adopting IFRS 18 Financial Statement Standards for Public Sector Bodies CASRAI",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "IFRS / Reporting"
+    ],
+    "published": "2026-11-28T04:08:56+00:00",
+    "first_seen": "2026-11-30T18:28:25.042105+00:00",
+    "last_seen": "2026-11-30T18:28:25.042106+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "8a78e1accd8856af": {
+    "id": "8a78e1accd8856af",
+    "title_key": "3ae876dc14dcee40",
+    "title": "HM Treasury Publishes Financial Reporting Advisory Board November 2026 Accounting Papers - CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkx3V1F0YWVMNmhaXzFlQXRORDZjN1Y5WnhaQldDSm03aTI1MGVNY2VYYWkwUnhtQlozMWdiZHRLcXNjR0d2bVNjMjhqU2V3eERzQVBZR09YcGNybGc1MnpzNWR1NWZfNDVmWEc0SXBvVGpweUU2b2R5RVFKaUFkTndtZmhwMVhYdnkwTFlGOFpZaWVjMTZpblJuVVlKcUZNdjBv?oc=5",
+    "summary": "HM Treasury Publishes Financial Reporting Advisory Board November 2026 Accounting Papers CASRAI",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-11-29T09:15:00+00:00",
+    "first_seen": "2026-11-30T18:28:25.042137+00:00",
+    "last_seen": "2026-11-30T18:28:25.042138+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "c466fc0ff738bac9": {
+    "id": "c466fc0ff738bac9",
+    "title_key": "ac92b63262a587a4",
+    "title": "IFLR awards interview: Jochem Rossel and Steven Cawdron of PwC Middle East - IFLR",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSEFpNnlZdWJzZDB1OGg3LTVER1hISWhTT29rMFZVcXdtbXlONmxvbzZkemVFbmJJUEZSN3puZldIdzc3Qnhsc3JwRWVZZS1LU183SEwybjNIbWRqZ3NnVGhpTlprZXRoWnU3MXh1emRHQ1dObmpQV3Fmb3NlODcwOUVvM29JVGdFSFlLd1haaE1pOXJtSjhlQkc2WVFGTlUwOFhMMUFLVl9zdkJ6NEF1VzRpSUFuRWV6OHJ1YWdOYXFDNmNjTFlKTUhwQ0hKREU?oc=5",
+    "summary": "IFLR awards interview: Jochem Rossel and Steven Cawdron of PwC Middle East IFLR",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-11-30T12:36:57+00:00",
+    "first_seen": "2026-11-30T18:28:28.604335+00:00",
+    "last_seen": "2026-11-30T18:28:28.604337+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "9fde5b6f39d2ef89": {
+    "id": "9fde5b6f39d2ef89",
+    "title_key": "e5e729b84f94a962",
+    "title": "Productivity mega deduction and other measures substantively enacted by Bill C-43 - EY",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVB0Q3dsZWRXUlp1cmlrS0dHUjZkMzFJdnAyMVRITm54ajVQTlRHTTZHOVVIdzZFWllNQUpqM001ekFTUVBGYzUxNU9LVlk3V2hzaFlWMGNXMlBkX0tpeGhtZjNuRFFEaVFBdndFY3lvbTl6eHFwTnFVVWRaSmdTZw?oc=5",
+    "summary": "Productivity mega deduction and other measures substantively enacted by Bill C-43 EY",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-11-27T08:00:00+00:00",
+    "first_seen": "2026-11-30T18:28:28.604366+00:00",
+    "last_seen": "2026-11-30T18:28:28.604367+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
