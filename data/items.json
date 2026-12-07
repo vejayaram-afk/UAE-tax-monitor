@@ -3367,7 +3367,7 @@
     ],
     "published": "2026-11-11T10:02:57+00:00",
     "first_seen": "2026-11-16T14:54:30.171905+00:00",
-    "last_seen": "2026-12-03T06:20:51.554540+00:00",
+    "last_seen": "2026-12-07T18:33:58.759022+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5658,7 +5658,7 @@
     ],
     "published": "2026-12-01T11:26:16+00:00",
     "first_seen": "2026-12-02T01:20:00.995273+00:00",
-    "last_seen": "2026-12-02T01:20:00.995275+00:00",
+    "last_seen": "2026-12-07T18:33:58.759104+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5712,7 +5712,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-03T06:20:34.121549+00:00",
-    "last_seen": "2026-12-04T14:22:45.102703+00:00",
+    "last_seen": "2026-12-07T18:33:43.688180+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -5730,7 +5730,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-03T06:20:34.121603+00:00",
-    "last_seen": "2026-12-04T14:22:45.102708+00:00",
+    "last_seen": "2026-12-07T18:33:43.688185+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -5820,7 +5820,7 @@
     ],
     "published": "2026-12-01T08:00:00+00:00",
     "first_seen": "2026-12-03T06:20:53.250773+00:00",
-    "last_seen": "2026-12-04T14:23:02.269509+00:00",
+    "last_seen": "2026-12-07T18:34:00.524707+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5838,7 +5838,7 @@
     ],
     "published": "2026-12-03T01:00:00+00:00",
     "first_seen": "2026-12-03T06:20:56.692709+00:00",
-    "last_seen": "2026-12-04T14:23:05.844420+00:00",
+    "last_seen": "2026-12-07T18:34:04.279612+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5856,7 +5856,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-04T14:22:45.102661+00:00",
-    "last_seen": "2026-12-04T14:22:45.102684+00:00",
+    "last_seen": "2026-12-07T18:33:43.688153+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -5874,7 +5874,7 @@
     ],
     "published": "2026-12-04T04:36:24+00:00",
     "first_seen": "2026-12-04T14:22:55.118185+00:00",
-    "last_seen": "2026-12-04T14:23:04.028911+00:00",
+    "last_seen": "2026-12-07T18:34:02.500972+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5892,7 +5892,7 @@
     ],
     "published": "2026-12-03T06:49:23+00:00",
     "first_seen": "2026-12-04T14:22:55.118245+00:00",
-    "last_seen": "2026-12-04T14:22:55.118248+00:00",
+    "last_seen": "2026-12-07T18:34:02.500981+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5928,7 +5928,7 @@
     ],
     "published": "2026-12-03T10:13:41+00:00",
     "first_seen": "2026-12-04T14:23:00.467982+00:00",
-    "last_seen": "2026-12-04T14:23:04.028950+00:00",
+    "last_seen": "2026-12-07T18:34:02.500988+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5946,7 +5946,7 @@
     ],
     "published": "2026-12-03T13:03:43+00:00",
     "first_seen": "2026-12-04T14:23:00.468047+00:00",
-    "last_seen": "2026-12-04T14:23:00.468049+00:00",
+    "last_seen": "2026-12-07T18:33:58.759108+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -5964,7 +5964,7 @@
     ],
     "published": "2026-12-04T11:05:31+00:00",
     "first_seen": "2026-12-04T14:23:02.269551+00:00",
-    "last_seen": "2026-12-04T14:23:02.269552+00:00",
+    "last_seen": "2026-12-07T18:34:00.524711+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6037,6 +6037,240 @@
     "published": "2026-12-03T12:06:47+00:00",
     "first_seen": "2026-12-04T14:23:05.844445+00:00",
     "last_seen": "2026-12-04T14:23:05.844446+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "770bb8ce5d861ec2": {
+    "id": "770bb8ce5d861ec2",
+    "title_key": "e7ba5a3913509685",
+    "title": "UAE Corporate Tax - Crowe",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbF94Zy1CTW5NVW1QMUNSM01LeVhjTFZTc2xQdGFxSlFPdDhIQ2pJcUx2am9CbjFnRkFLWk90TEpQSk9GMmZWekVsdFl2VUk4Z0pVY3RnWGozZ0hZSVlvekY3cmdNd2VQNmduNFlDdjJrVmRSR1NGTzBVQWpRZmtURE9fMnk2S3A3SWc3X1FXVDFLNVE?oc=5",
+    "summary": "UAE Corporate Tax Crowe",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-07T12:34:52+00:00",
+    "first_seen": "2026-12-07T18:33:53.269650+00:00",
+    "last_seen": "2026-12-07T18:33:56.813246+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "6ea87fe7c6f4959f": {
+    "id": "6ea87fe7c6f4959f",
+    "title_key": "ced8de893824d8ad",
+    "title": "Phased Introduction Of UAE’s E-invoicing Mandate - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3F5VGZYY0pDVm9SR2x4TWthU1ZoUnk2WTQxMzBvUnJXLXVaeHNkdWZBMlJzOHlrYXN2MngwSWxlRmdFMzJQVVVuZm52LXpBVUk3YXhmbDVPaEZrUGVlOHZ3S3dFbjU5ZkRrTmI1VDhHNGI5WHh3UGZnSE1odmhDczBkZjhxMGZHTElxZXdOejI4WlJNVkR2dk4wUnJGWFQxSXlvZEFobUlVRzhvVDRUMHNQTkFObUo0TzR3bS1YWUlLbUZreEE?oc=5",
+    "summary": "Phased Introduction Of UAE’s E-invoicing Mandate Legal 500",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-12-07T16:21:58+00:00",
+    "first_seen": "2026-12-07T18:33:53.269686+00:00",
+    "last_seen": "2026-12-07T18:33:58.759010+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "a6af5f4dc24da630": {
+    "id": "a6af5f4dc24da630",
+    "title_key": "9c5a42f2282945c2",
+    "title": "Personal ownership keeps rent and sale gains outside UAE corporate tax - Construction Week Online",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdm9Pc3JyTWNnZXIyUUI4ajM1MG05NHBmR3Nqd1padVNnVlM2NFZ6YVExY0tBeGtGVXZzNnR2eDI1UVQzMHcwM2t4ZDFobjV0bGYzRURCVHJaUFBnUEt5b1pReDFmUThYOE9OV1l0d3FCN0VsZFlsamV6OGtwV0hNUlNuck9MWHIxRDJOeFZNUDhoX0U0TWNoZktDQlBMSU1zb05pMm14elVIRzJrckJGNGduVjEyNXV3NnhWSkI2Q045N1YyZHc?oc=5",
+    "summary": "Personal ownership keeps rent and sale gains outside UAE corporate tax Construction Week Online",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-05T07:00:00+00:00",
+    "first_seen": "2026-12-07T18:33:53.269709+00:00",
+    "last_seen": "2026-12-07T18:34:02.500985+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "6de4683cf80a21dd": {
+    "id": "6de4683cf80a21dd",
+    "title_key": "1979ff5cf7a88c42",
+    "title": "Resolving Economic Double Taxation: Article 9 of India–UAE DTAA and Article 17 of MLI - TaxGuru",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1BnV0hFQlF1NVBUdjlhaE5aN21iUDBLZThpcjJ2cXV3TGh3emxjaElvQ3VhaXBoVGJ2YVI3bnZuUDFzOEdHbFE0N0hWc1NWMHpvaDRDMXFseEUxY2c3eEc5M3k2Q3JqSy1LdFJ3RWFFTktnWFYtWWJKNWRVRWNLV1EyUUdtMnBCdEs2UUlwaVNCM09vdWRVemo0c05ndzctc0Nsdm9BajFHbHN2dHc?oc=5",
+    "summary": "Resolving Economic Double Taxation: Article 9 of India–UAE DTAA and Article 17 of MLI TaxGuru",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-05T14:28:25+00:00",
+    "first_seen": "2026-12-07T18:33:53.269734+00:00",
+    "last_seen": "2026-12-07T18:34:02.500991+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "a757d8c2117f561e": {
+    "id": "a757d8c2117f561e",
+    "title_key": "9b9144887b2f5a3e",
+    "title": "Ras Al Khaimah Free Zone Licence Cost in Year One - WOW-RAK",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lVGlUUG5KemsxdkxPREZkbUpOS2I0aVBfMXAtTzBmNUIxUDR0REs0eWVqTjZaQjNZeTNZUXRndnlVTWxNNVlJdk5SaDBwdw?oc=5",
+    "summary": "Ras Al Khaimah Free Zone Licence Cost in Year One WOW-RAK",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-07T02:56:45+00:00",
+    "first_seen": "2026-12-07T18:33:53.269752+00:00",
+    "last_seen": "2026-12-07T18:33:53.269753+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "5f5454077b36343f": {
+    "id": "5f5454077b36343f",
+    "title_key": "1b86fd2523c90947",
+    "title": "BCL Globiz Strengthens Its Digital Offering with the Launch of BCL Connect - NewsAffinity",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMXptc2ZyaXpXUjVER21FamFUZzBtSW54cmtYMFlFT3ptLXBKOHFVSk1YNG8xTDZjTnd0MlNwTTZPdTZENnpXbVFmcWtHT2ljSndpWlBLcGZCQ2lkb2hyUTM3ZlRmWTBSUTZNZWpyVFNtS3VnU1VVMXZnQ3dGa3pZTGtiMEpxbjA3VUVDZFJjMnFyQV9VZFliMEFBNmZseE1XbWc?oc=5",
+    "summary": "BCL Globiz Strengthens Its Digital Offering with the Launch of BCL Connect NewsAffinity",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-04T13:09:10+00:00",
+    "first_seen": "2026-12-07T18:33:53.269772+00:00",
+    "last_seen": "2026-12-07T18:33:53.269773+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "27883759090f098d": {
+    "id": "27883759090f098d",
+    "title_key": "a144cc4e76eead17",
+    "title": "Top 10 Best Accounting Softwares In UAE 2026 - Nubia Magazine!",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13M3dTaDhGUi0xampjaGNmNjJEWURjcTZmOEF6ZjRpWlk3cU9qRWlPUmpIdzBkLVktVGk0SnJuMHp2eEMzQWhOb0ZlS0pOMlljQzFsbGwxcGtOWVc5VkdzX1JBS0Q5WVFrN3puY2ZjMA?oc=5",
+    "summary": "Top 10 Best Accounting Softwares In UAE 2026 Nubia Magazine!",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-05T14:30:00+00:00",
+    "first_seen": "2026-12-07T18:33:53.269789+00:00",
+    "last_seen": "2026-12-07T18:34:02.501055+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "4657f379eee48599": {
+    "id": "4657f379eee48599",
+    "title_key": "9e4598ba0bfb0f24",
+    "title": "Tax regulations are changing fast: what banks must do to keep pace - CFO Dive",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONXRqcnV0RUNpZnplWmFoVWI1UkJ0TzR5Y1hCY25YZnVtZXg4Mmdabkg5Y1BNLVRWSVdwUUJIM1NmREVOU0lNS0pxZVlyTm5ndnZaTEs5WURVLWx0QnNtd2RqaHpNYXVubW5wQkNGOGRDeXN6V245M0ptTUdtV2Rqd0JOZEhIOFVLNTEwOGFrVlRQSENoU2tMaVZvWTUwTUZXSHZEekp3?oc=5",
+    "summary": "Tax regulations are changing fast: what banks must do to keep pace CFO Dive",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-07T10:00:54+00:00",
+    "first_seen": "2026-12-07T18:33:58.759058+00:00",
+    "last_seen": "2026-12-07T18:33:58.759060+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "1c8de0e6faa459f0": {
+    "id": "1c8de0e6faa459f0",
+    "title_key": "b0f3207dc1461732",
+    "title": "ADIB completes AED 1.75 bn rights issue, drawing over AED 13 bn in subscriptions - EnterpriseAM",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSm1mQjZtQi1RUnp2M1phbW9oSjJWeVYyUUl4cGY1cktNOUxCMTJZZlg3X0s1MWlwX0hJYkNvRXlrVUtaVWkwajJqTVFLT3ZBSWx4Y1dBLTYtdGFkY2lKN2lDV0JSQXVsbUplalRXRlZDV3NBZWFEZEZ5NVNPZjBETWNMeEZUMDZDV0dSZG9FUHZ3VXhFRjNJNnZkU2VXeXZTWlk4UXRSdTVrb2JUbWNBVDQ2YnlkU1k?oc=5",
+    "summary": "ADIB completes AED 1.75 bn rights issue, drawing over AED 13 bn in subscriptions EnterpriseAM",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-07T03:05:33+00:00",
+    "first_seen": "2026-12-07T18:33:58.759098+00:00",
+    "last_seen": "2026-12-07T18:33:58.759099+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "95cf5a643fee0620": {
+    "id": "95cf5a643fee0620",
+    "title_key": "27aff48235a3a574",
+    "title": "Derivatives, Legislative and Regulatory Weekly Update (December 4, 2026) - Gibson Dunn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDBGcl9jcjd5cV9Nckt6VzRfOEVqWXd2YWRGOHZIRmtWeWJCdFR3OEJCSzd3MjNvYVNCVGdaYjFQTDZPTGV5THRRR0sybS1ONlplektTYm5aT2YyR3JpREVJU0haQ2VvUUpQdUJmRVBtY280OTFWMm1jRjlrZU45VkNISTVCM016SE9uLWFWWF9OS0swN082RmFBSXU?oc=5",
+    "summary": "Derivatives, Legislative and Regulatory Weekly Update (December 4, 2026) Gibson Dunn",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "VAT"
+    ],
+    "published": "2026-12-05T00:03:17+00:00",
+    "first_seen": "2026-12-07T18:34:00.524692+00:00",
+    "last_seen": "2026-12-07T18:34:00.524697+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "effae1e68a9f2ac4": {
+    "id": "effae1e68a9f2ac4",
+    "title_key": "f348386f1c22ba19",
+    "title": "Abdulaziz Al Mulla: The 55Th Eid Al Etihad Is An Occasion To Renew Our Pledge Of Loyalty To Our Nation And Its Leadership - menafn",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOck8wcGQ5Ym5IN0tWR2s0RkR6M2tkbDJrR2pMMU1yMmVHMVFtZlEyUFJiSS1MalJVd0xqQnpGVUQ1d0FyTmZTbzFEQUI3cTlyMzlqNURvdXZjUkJROWJjYnVET1pYSjBqTDVHaFg4cllmZkg3UXlXSVFBb3FwM0gtZmdpSl9MeDd3R2FUTlEwTFIzMlQ1RzRUYkFWRDE3VlZNbGtRMWFORUNSTkhkZnJHWXpQSE1YTWZZUEVhX2xSSFNYakllZGFuMFJtZnRubG4yLTBRZk1RYXQxMUU5d3p6MndBZks?oc=5",
+    "summary": "Abdulaziz Al Mulla: The 55Th Eid Al Etihad Is An Occasion To Renew Our Pledge Of Loyalty To Our Nation And Its Leadership menafn",
+    "source": "News — FTA Announcements",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-02T10:15:34+00:00",
+    "first_seen": "2026-12-07T18:34:02.501026+00:00",
+    "last_seen": "2026-12-07T18:34:02.501027+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "466405f2a5b1cdfa": {
+    "id": "466405f2a5b1cdfa",
+    "title_key": "2cd513775234f531",
+    "title": "Saudi Arabia to Introduce 15% Minimum Tax on Multinational - openPR.com",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDlueHBZUkJNcDFKa3p4UEphR0o5TlVIOHp5Tkl2UUQ0bHExNVB6RWdVWDJQd0oxUmQ2d0RfV1pPREJ6aGJHenNNM1FMSHJPSjdlX3dncmxCajN3cUFmRmdMVHZxeGxKMUFkZnd2dGYyU0dsWTQxQkpQY0xOMHVxUUwwTERDcGJSZ2oxUXpLR1RRa0RBcnNscQ?oc=5",
+    "summary": "Saudi Arabia to Introduce 15% Minimum Tax on Multinational openPR.com",
+    "source": "News — FTA Announcements",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-04T08:47:45+00:00",
+    "first_seen": "2026-12-07T18:34:02.501049+00:00",
+    "last_seen": "2026-12-07T18:34:02.501050+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "4f690a4603e94ddd": {
+    "id": "4f690a4603e94ddd",
+    "title_key": "9e22ebe677144403",
+    "title": "Intercompany services: the next chapter for transfer pricing - EY",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSENwQ25yb2JhaVJLV0t4LVNHWktJY3BPbFdtcUZ0NWpkeGx6QWMzSF9ZQlNHZERBLV9NRldPaUcyZXdseFVyclF6Q3UySURHeUpJVFZWVVVLdE9sZHFfYnFqTm01d3J3UllMcUhHZ3dOdHVGdkxHT1NCeEZxYmdTR0d5aHUwSzBYRDNTWVc5NktsVF82WkZ0emNiZG1mV1JUUVhBYnZ4VG0yTVM0T1I4aWp4dk0?oc=5",
+    "summary": "Intercompany services: the next chapter for transfer pricing EY",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Transfer Pricing"
+    ],
+    "published": "2026-12-01T08:00:00+00:00",
+    "first_seen": "2026-12-07T18:34:04.279597+00:00",
+    "last_seen": "2026-12-07T18:34:04.279603+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
