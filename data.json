@@ -1,6 +1,101 @@
 {
-  "generated": "2026-12-08T17:43:38.139482+00:00",
+  "generated": "2026-12-09T20:01:32.443295+00:00",
   "items": [
+    {
+      "id": "44d29c76b4bf130a",
+      "title_key": "c0c467fa83df27ca",
+      "title": "Ministry of Finance issues decision setting out financial threshold and controls governing input tax recovery for cash payments",
+      "url": "https://mof.gov.ae/en/news/ministry-of-finance-issues-decision-setting-out-financial-threshold-and-controls-governing-input-tax-recovery-for-cash-payments/",
+      "summary": "",
+      "source": "Ministry of Finance — News",
+      "authority": "official",
+      "categories": [
+        "VAT"
+      ],
+      "published": null,
+      "first_seen": "2026-12-09T20:01:06.760897+00:00",
+      "last_seen": "2026-12-09T20:01:06.760917+00:00",
+      "domain": "mof.gov.ae",
+      "read": false,
+      "actioned": false,
+      "is_new": true
+    },
+    {
+      "id": "44d0f3a655c7155a",
+      "title_key": "6962417473a0b71c",
+      "title": "UAE sets Dh100,000 cash payment limit for VAT recovery for businesses - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXdud0haMlU3UUU0VUZ0SlJZd0QxOGx2OXd5UzNtTzJLUjRyTlp2SDFVOXpEVTdzYjFfb0I5THNEU194VEczeUlIMTBRRDZuczhEcm1pYzJxY3lPZS1NUDl4anVicURjQi1rd0E0X1M5NUZMODBzeUtNU2E3SVhoMVV6X3FKNWpXNVhjVkljLUhheW1pUk14dGtYMnl3ZVhqNTc1djN1THluNEpsZTBXQW1GclBEUmtiQjc00gHOAUFVX3lxTE9NRWw1OWFCaFMxT2VscUQwV3ZQWnQxT2h1YklqVVdTN1R0bFZwNEtWd0lxWXBrdFc4Z0h3TUh6RlhRcHBDWXJyX0Y3cjVpNmREcjJkXzZoZFhOU2xVTWdHWHdUOFJyX01EenFRTFV5NlVOQTJ4cWdCcXMtRm1BX1dGR2FDQzdOZHF5alE5STk3THhVaEx5N0ZvOGxXc0JwTjJjc2RiQ09VenNaSm1kU3BDcmVKbkJTTjQ2TjUzNVV0RkpnUzREUWptNFZJVHBn?oc=5",
+      "summary": "UAE sets Dh100,000 cash payment limit for VAT recovery for businesses Gulf News",
+      "source": "News — UAE Corporate Tax",
+      "authority": "news",
+      "categories": [
+        "VAT"
+      ],
+      "published": "2026-12-09T13:00:57+00:00",
+      "first_seen": "2026-12-09T20:01:19.847585+00:00",
+      "last_seen": "2026-12-09T20:01:19.847586+00:00",
+      "domain": "news.google.com",
+      "read": false,
+      "actioned": false,
+      "is_new": true
+    },
+    {
+      "id": "8c2ef4f13a60f555",
+      "title_key": "fb29a42e86accaaf",
+      "title": "International Accounting Standards Board Finalises Targeted Amendments to IAS 37 on Provisions - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeTdqTDRCWWZIRU16bXlTUk1pa2MwWEpXQVd3SGxjVlhpbmRCV2QxMVAtRXlyT1Y3MzdjbW9jd1RoV2ZZMmRkSVNDb09SWnBkLU0xaThzTE1Ic0Q3QmJCQTV4aGR5MGp5RGlMUWRXNUNwSlN5NFhmR2laR0psVU91akVORUMzUk9wUlE?oc=5",
+      "summary": "International Accounting Standards Board Finalises Targeted Amendments to IAS 37 on Provisions Wisevoter",
+      "source": "News — IFRS Standards",
+      "authority": "news",
+      "categories": [
+        "IFRS / Reporting"
+      ],
+      "published": "2026-12-09T12:18:00+00:00",
+      "first_seen": "2026-12-09T20:01:27.084142+00:00",
+      "last_seen": "2026-12-09T20:01:27.084144+00:00",
+      "domain": "news.google.com",
+      "read": false,
+      "actioned": false,
+      "is_new": true
+    },
+    {
+      "id": "8bddff21b9060c46",
+      "title_key": "01e6b6743010adc8",
+      "title": "UAE VAT 2026: A Finance Team's Budget, Owners and Operating Calendar - Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXRwWG1WQkdSbXh6ZFlzTzlGY3NYQ1AxNm94SkpQUEJlMmxNRXM3UzkzMzFmV2dkRWxXc1FXSVpQZFR0ajBDZ3BoS2lnb1Nfd0pFU2xyV05mNUdSRjhOSEZtQ2VVaW8zaV9lY2dkOGlaUU8tSHJtNkRpWXlIcy0yMW4zVWxac1lHcDlQcjByMXRtQQ?oc=5",
+      "summary": "UAE VAT 2026: A Finance Team's Budget, Owners and Operating Calendar Global Advisory Experts",
+      "source": "News — UAE Corporate Tax",
+      "authority": "news",
+      "categories": [
+        "VAT"
+      ],
+      "published": "2026-12-09T11:33:42+00:00",
+      "first_seen": "2026-12-09T20:01:19.847558+00:00",
+      "last_seen": "2026-12-09T20:01:25.347740+00:00",
+      "domain": "news.google.com",
+      "read": false,
+      "actioned": false,
+      "is_new": true
+    },
+    {
+      "id": "edccdefc84249bf4",
+      "title_key": "4b1cb0d15bc2b298",
+      "title": "UAE Is Now Zoho’s Fourth-Largest Market as It Launches Industry Software at GITEX - Tbreak UAE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SRVQ2UmM1ZW04ZU9KTEVDcC1sN0JwRzZyVVl1TWNnWEc5SllHVlRmNVkyazIzTW5CWHBINjRyRE9sWUVEMDdCNXpNQWZSa0tQSkRfNWhWdjJ0SkxQNDc3NFNFYUcyN2Q5N1E?oc=5",
+      "summary": "UAE Is Now Zoho’s Fourth-Largest Market as It Launches Industry Software at GITEX Tbreak UAE",
+      "source": "News — UAE E-Invoicing",
+      "authority": "news",
+      "categories": [
+        "Other"
+      ],
+      "published": "2026-12-09T10:55:00+00:00",
+      "first_seen": "2026-12-09T20:01:25.347773+00:00",
+      "last_seen": "2026-12-09T20:01:25.347775+00:00",
+      "domain": "news.google.com",
+      "read": false,
+      "actioned": false,
+      "is_new": true
+    },
     {
       "id": "decf65ae4c58ae26",
       "title_key": "8367e85143945e16",
@@ -14,7 +109,7 @@
       ],
       "published": "2026-12-08T16:56:19+00:00",
       "first_seen": "2026-12-08T17:43:25.501043+00:00",
-      "last_seen": "2026-12-08T17:43:36.629658+00:00",
+      "last_seen": "2026-12-09T20:01:19.847510+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -52,7 +147,7 @@
       ],
       "published": "2026-12-08T12:33:45+00:00",
       "first_seen": "2026-12-08T17:43:25.501197+00:00",
-      "last_seen": "2026-12-08T17:43:31.087423+00:00",
+      "last_seen": "2026-12-09T20:01:25.347789+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -71,7 +166,7 @@
       ],
       "published": "2026-12-08T10:48:29+00:00",
       "first_seen": "2026-12-08T17:43:31.087410+00:00",
-      "last_seen": "2026-12-08T17:43:31.087412+00:00",
+      "last_seen": "2026-12-09T20:01:25.347782+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -90,7 +185,7 @@
       ],
       "published": "2026-12-08T09:15:00+00:00",
       "first_seen": "2026-12-08T17:43:32.936175+00:00",
-      "last_seen": "2026-12-08T17:43:32.936178+00:00",
+      "last_seen": "2026-12-09T20:01:27.084108+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -147,7 +242,7 @@
       ],
       "published": "2026-12-07T16:21:58+00:00",
       "first_seen": "2026-12-07T18:33:53.269686+00:00",
-      "last_seen": "2026-12-08T17:43:31.087277+00:00",
+      "last_seen": "2026-12-09T20:01:25.347707+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -204,7 +299,7 @@
       ],
       "published": "2026-12-07T10:00:54+00:00",
       "first_seen": "2026-12-07T18:33:58.759058+00:00",
-      "last_seen": "2026-12-08T17:43:31.087334+00:00",
+      "last_seen": "2026-12-09T20:01:25.347716+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -242,7 +337,7 @@
       ],
       "published": "2026-12-07T02:56:45+00:00",
       "first_seen": "2026-12-07T18:33:53.269752+00:00",
-      "last_seen": "2026-12-08T17:43:34.765391+00:00",
+      "last_seen": "2026-12-09T20:01:19.847596+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -261,7 +356,7 @@
       ],
       "published": "2026-12-07T01:10:24+00:00",
       "first_seen": "2026-12-08T17:43:31.087360+00:00",
-      "last_seen": "2026-12-08T17:43:31.087362+00:00",
+      "last_seen": "2026-12-09T20:01:25.347721+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -280,7 +375,7 @@
       ],
       "published": "2026-12-05T14:30:00+00:00",
       "first_seen": "2026-12-07T18:33:53.269789+00:00",
-      "last_seen": "2026-12-08T17:43:34.765406+00:00",
+      "last_seen": "2026-12-09T20:01:25.347791+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -299,7 +394,7 @@
       ],
       "published": "2026-12-05T14:28:25+00:00",
       "first_seen": "2026-12-07T18:33:53.269734+00:00",
-      "last_seen": "2026-12-08T17:43:34.765395+00:00",
+      "last_seen": "2026-12-09T20:01:19.847592+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -318,7 +413,7 @@
       ],
       "published": "2026-12-05T11:40:20+00:00",
       "first_seen": "2026-12-08T17:43:25.501093+00:00",
-      "last_seen": "2026-12-08T17:43:34.765302+00:00",
+      "last_seen": "2026-12-09T20:01:19.847524+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -356,7 +451,7 @@
       ],
       "published": "2026-12-05T00:03:17+00:00",
       "first_seen": "2026-12-07T18:34:00.524692+00:00",
-      "last_seen": "2026-12-08T17:43:32.936126+00:00",
+      "last_seen": "2026-12-09T20:01:27.084099+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -375,7 +470,7 @@
       ],
       "published": null,
       "first_seen": "2026-12-04T14:22:45.102661+00:00",
-      "last_seen": "2026-12-08T17:43:12.571108+00:00",
+      "last_seen": "2026-12-09T20:01:06.760931+00:00",
       "domain": "mof.gov.ae",
       "read": false,
       "actioned": false,
@@ -394,7 +489,7 @@
       ],
       "published": "2026-12-04T13:09:10+00:00",
       "first_seen": "2026-12-07T18:33:53.269772+00:00",
-      "last_seen": "2026-12-08T17:43:31.087419+00:00",
+      "last_seen": "2026-12-09T20:01:25.347785+00:00",
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
@@ -622,7 +717,7 @@
       ],
       "published": null,
       "first_seen": "2026-12-03T06:20:34.121549+00:00",
-      "last_seen": "2026-12-08T17:43:12.571165+00:00",
+      "last_seen": "2026-12-09T20:01:06.760935+00:00",
       "domain": "mof.gov.ae",
       "read": false,
       "actioned": false,
@@ -721,7 +816,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "08a8d75cdc3d0e64",
@@ -740,7 +835,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "52ef6fde3626a2c5",
@@ -759,7 +854,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f100e139537d1185",
@@ -778,7 +873,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "377564f76ead8231",
@@ -854,7 +949,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6d81daa2aca329de",
@@ -873,7 +968,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7b1448fcf2fe175f",
@@ -1158,7 +1253,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "95741141903bac63",
@@ -1196,7 +1291,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7944d48a7ce0eee0",
@@ -1406,7 +1501,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c29b30aba4943433",
@@ -1463,7 +1558,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6a69ceddf918f21d",
@@ -1673,7 +1768,7 @@
       "domain": "news.google.com",
       "read": false,
       "actioned": false,
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2f71ea8f33d167ce",
