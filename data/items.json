@@ -3421,7 +3421,7 @@
     ],
     "published": "2026-11-12T14:59:13+00:00",
     "first_seen": "2026-11-16T14:54:30.171985+00:00",
-    "last_seen": "2026-12-15T00:39:58.619437+00:00",
+    "last_seen": "2026-12-16T01:58:17.358590+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6486,7 +6486,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-09T20:01:06.760897+00:00",
-    "last_seen": "2026-12-15T00:39:43.001164+00:00",
+    "last_seen": "2026-12-16T01:58:00.585171+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -6504,7 +6504,7 @@
     ],
     "published": "2026-12-09T11:33:42+00:00",
     "first_seen": "2026-12-09T20:01:19.847558+00:00",
-    "last_seen": "2026-12-15T00:39:58.619395+00:00",
+    "last_seen": "2026-12-16T01:58:17.358595+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6522,7 +6522,7 @@
     ],
     "published": "2026-12-09T13:00:57+00:00",
     "first_seen": "2026-12-09T20:01:19.847585+00:00",
-    "last_seen": "2026-12-15T00:40:02.162865+00:00",
+    "last_seen": "2026-12-16T01:58:20.996361+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6612,7 +6612,7 @@
     ],
     "published": "2026-12-09T18:03:48+00:00",
     "first_seen": "2026-12-10T22:00:01.021650+00:00",
-    "last_seen": "2026-12-15T00:40:02.162861+00:00",
+    "last_seen": "2026-12-16T01:58:20.996365+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6630,7 +6630,7 @@
     ],
     "published": "2026-12-09T14:04:07+00:00",
     "first_seen": "2026-12-10T22:00:01.021677+00:00",
-    "last_seen": "2026-12-15T00:40:02.162856+00:00",
+    "last_seen": "2026-12-16T01:58:20.996357+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6648,7 +6648,7 @@
     ],
     "published": "2026-12-10T08:05:06+00:00",
     "first_seen": "2026-12-10T22:00:01.021701+00:00",
-    "last_seen": "2026-12-15T00:39:55.003078+00:00",
+    "last_seen": "2026-12-16T01:58:13.715640+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6738,7 +6738,7 @@
     ],
     "published": "2026-12-09T14:27:49+00:00",
     "first_seen": "2026-12-10T22:00:09.701799+00:00",
-    "last_seen": "2026-12-15T00:40:04.006783+00:00",
+    "last_seen": "2026-12-16T01:58:22.809123+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6756,7 +6756,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-11T22:55:48.856407+00:00",
-    "last_seen": "2026-12-15T00:39:43.001158+00:00",
+    "last_seen": "2026-12-16T01:58:00.585166+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -6774,7 +6774,7 @@
     ],
     "published": "2026-12-10T20:48:51+00:00",
     "first_seen": "2026-12-11T22:56:00.993991+00:00",
-    "last_seen": "2026-12-15T00:40:04.006767+00:00",
+    "last_seen": "2026-12-16T01:58:22.809064+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6792,7 +6792,7 @@
     ],
     "published": "2026-12-11T12:33:20+00:00",
     "first_seen": "2026-12-11T22:56:00.994043+00:00",
-    "last_seen": "2026-12-15T00:40:02.162831+00:00",
+    "last_seen": "2026-12-16T01:58:20.996333+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6810,7 +6810,7 @@
     ],
     "published": "2026-12-11T11:53:25+00:00",
     "first_seen": "2026-12-11T22:56:00.994076+00:00",
-    "last_seen": "2026-12-15T00:40:02.162852+00:00",
+    "last_seen": "2026-12-16T01:58:20.996352+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6864,7 +6864,7 @@
     ],
     "published": "2026-12-11T18:36:45+00:00",
     "first_seen": "2026-12-11T22:56:02.790750+00:00",
-    "last_seen": "2026-12-15T00:40:02.162846+00:00",
+    "last_seen": "2026-12-16T01:58:20.996348+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6900,7 +6900,7 @@
     ],
     "published": "2026-12-11T10:28:24+00:00",
     "first_seen": "2026-12-11T22:56:02.790841+00:00",
-    "last_seen": "2026-12-15T00:39:55.003014+00:00",
+    "last_seen": "2026-12-16T01:58:13.715624+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6918,7 +6918,7 @@
     ],
     "published": "2026-12-11T20:32:27+00:00",
     "first_seen": "2026-12-11T22:56:02.790883+00:00",
-    "last_seen": "2026-12-15T00:39:55.003101+00:00",
+    "last_seen": "2026-12-16T01:58:13.715704+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6973,7 +6973,7 @@
     ],
     "published": "2026-12-11T00:00:08+00:00",
     "first_seen": "2026-12-11T22:56:06.353853+00:00",
-    "last_seen": "2026-12-15T00:39:58.619404+00:00",
+    "last_seen": "2026-12-16T01:58:17.358598+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7045,7 +7045,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-15T00:39:43.001113+00:00",
-    "last_seen": "2026-12-15T00:39:43.001138+00:00",
+    "last_seen": "2026-12-16T01:58:00.585143+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -7063,7 +7063,7 @@
     ],
     "published": "2026-12-14T11:38:28+00:00",
     "first_seen": "2026-12-15T00:39:53.177859+00:00",
-    "last_seen": "2026-12-15T00:40:02.162841+00:00",
+    "last_seen": "2026-12-16T01:58:20.996342+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7081,7 +7081,7 @@
     ],
     "published": "2026-12-14T09:06:12+00:00",
     "first_seen": "2026-12-15T00:39:53.177916+00:00",
-    "last_seen": "2026-12-15T00:40:02.162870+00:00",
+    "last_seen": "2026-12-16T01:58:20.996373+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7099,7 +7099,7 @@
     ],
     "published": "2026-12-11T10:31:59+00:00",
     "first_seen": "2026-12-15T00:39:55.003066+00:00",
-    "last_seen": "2026-12-15T00:39:55.003068+00:00",
+    "last_seen": "2026-12-16T01:58:13.715632+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7117,7 +7117,7 @@
     ],
     "published": "2026-12-12T11:18:14+00:00",
     "first_seen": "2026-12-15T00:39:55.003124+00:00",
-    "last_seen": "2026-12-15T00:40:02.162874+00:00",
+    "last_seen": "2026-12-16T01:58:20.996377+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7135,7 +7135,7 @@
     ],
     "published": "2026-12-14T08:34:17+00:00",
     "first_seen": "2026-12-15T00:39:56.767715+00:00",
-    "last_seen": "2026-12-15T00:39:56.767722+00:00",
+    "last_seen": "2026-12-16T01:58:15.473684+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7153,7 +7153,7 @@
     ],
     "published": "2026-12-14T13:34:42+00:00",
     "first_seen": "2026-12-15T00:39:58.619324+00:00",
-    "last_seen": "2026-12-15T00:39:58.619330+00:00",
+    "last_seen": "2026-12-16T01:58:17.358519+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7207,7 +7207,7 @@
     ],
     "published": "2026-12-09T16:10:17+00:00",
     "first_seen": "2026-12-15T00:40:00.387768+00:00",
-    "last_seen": "2026-12-15T00:40:00.387774+00:00",
+    "last_seen": "2026-12-16T01:58:19.228023+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7225,7 +7225,152 @@
     ],
     "published": "2026-12-14T06:35:00+00:00",
     "first_seen": "2026-12-15T00:40:00.387812+00:00",
-    "last_seen": "2026-12-15T00:40:00.387814+00:00",
+    "last_seen": "2026-12-16T01:58:19.228084+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "ab51e4e9e1e8940f": {
+    "id": "ab51e4e9e1e8940f",
+    "title_key": "38b292b4190222ab",
+    "title": "MIDDLE EAST TAX ALERT | UAE | Ministerial Decision No. 256 of 2026 (Cash Payments and Input Tax Recovery) - Alvarez & Marsal",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUMzTzg5Z19VOFVXRDZGZFhpSEk1Ym1EU0Vma0diU1o0TWhOX1hjZURMZXctaFdaUkVnNXpDUmJicldfN2dHSmJlUzRrSVgwOTYtbko4MlZTNHpXVXpDcnRQSnVUMk5XWDVISV9Bckp3TTlDU0NJUng4R0tuaThmampoVHFHaEJNQzZDbnBNXzZrTzIyeTBpTGthdW5sV3ZWR0lhOUpIOW1Mb0FRa2drX0o0LWszdkZTeC05UExSSXE0OHNEUTBHUlJiMl81dFdKbktZNm9TTl8wMTlzRnJ4NDdMNlI?oc=5",
+    "summary": "MIDDLE EAST TAX ALERT | UAE | Ministerial Decision No. 256 of 2026 (Cash Payments and Input Tax Recovery) Alvarez & Marsal",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "VAT"
+    ],
+    "published": "2026-12-15T05:01:47+00:00",
+    "first_seen": "2026-12-16T01:58:11.900504+00:00",
+    "last_seen": "2026-12-16T01:58:13.715599+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "77344d245d8c07b7": {
+    "id": "77344d245d8c07b7",
+    "title_key": "df7f9156264b4c3d",
+    "title": "UAE Corporate Tax for Companies with Foreign Clients (2026): Mainland vs Free Zone - OneSafe",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1FRdEMySnh6MmxsME5Hc0JfS3llM0E5aDVwZ3l2WU91NURxSUNEWDNrNWF2bnBhMWVYb1lHazhMVHpodW9xMXJranZrVzY2bkhHbVN6SWFCSDVRSGR2ZF9aaVU4Z0dReFNObW1nWTRhbU9xS3BhWVoyM19nMkdhMGdQZkpLRjQ?oc=5",
+    "summary": "UAE Corporate Tax for Companies with Foreign Clients (2026): Mainland vs Free Zone OneSafe",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-16T00:58:13+00:00",
+    "first_seen": "2026-12-16T01:58:11.900563+00:00",
+    "last_seen": "2026-12-16T01:58:11.900565+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "c1a643b56f116910": {
+    "id": "c1a643b56f116910",
+    "title_key": "d60876f7c66fedb5",
+    "title": "RAKEZ Corporate Tax and VAT Registration: Deadlines, Fees - WOW-RAK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YUl9vQ1VTUGhVaXF6NXI2QXFwM2VOWFljYXRtSHk0V0ZRdzFFN0xiSnZpZUJsY2VsSGh2dzAzcEV5RlJ1UTBUakNqMlBZc3ZfN2YxREppOG9kc1BjbTVaLUZlWFNvQQ?oc=5",
+    "summary": "RAKEZ Corporate Tax and VAT Registration: Deadlines, Fees WOW-RAK",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax",
+      "VAT"
+    ],
+    "published": "2026-12-15T02:58:23+00:00",
+    "first_seen": "2026-12-16T01:58:11.900597+00:00",
+    "last_seen": "2026-12-16T01:58:11.900599+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "ab0ffb8f9aae9667": {
+    "id": "ab0ffb8f9aae9667",
+    "title_key": "079106814aa93e81",
+    "title": "Dubai Mainland Company Bank Account: USD Account, Mainland vs Free Zone (2026) - OneSafe",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nQWdFSC1KblVvTHlSRk13S0REcUpQV1NkYm1OMHdkTmc0X3kyZTlkUVpjTzhaZG1ON2xIZ3pReUJwS29BQWZ2eU9PUFhUTkZmUDVadjhQLWJwbmo1b3h0NVJMZDlOZWF0TVJMbGdiSlU?oc=5",
+    "summary": "Dubai Mainland Company Bank Account: USD Account, Mainland vs Free Zone (2026) OneSafe",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-16T00:58:13+00:00",
+    "first_seen": "2026-12-16T01:58:11.900632+00:00",
+    "last_seen": "2026-12-16T01:58:11.900633+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "1bdfaffe40bdb778": {
+    "id": "1bdfaffe40bdb778",
+    "title_key": "90f8d88ad1db848b",
+    "title": "UAE tax 2027: What UAE businesses need to prepare for - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1ZPLVJ3dmxFTkxlSU5rUi1iWDNnbkpua05GaVYzMFNoUzZwU2JoOTVldGUtdi1uOEpIa3gwZXNkbXhjSmJJd0FfY0RxRVBQcGc3Wkt6MFVGRk9jUUN0RGxmeHNldFRHODJmS2M4ZUZFRkgyYVVDd2NhSEFpaU40aGVsYy1zS0YwZUdIWmpwaTdVWVdNY1R0NFd4YzQwU1laRXFsUVdB0gG4AUFVX3lxTFA5RnJZQTNOSFVBVlNtWGxBemljWWEyb1JMWHlzTlpueTRfSGtzaTNWXzkxcmRFWXh1UzZJUzFkdFY3Z0pHWDN5eU9xWWxzUVJ5MTBWQnFLeFVocTRvS21iVkhzaTVTZ1ljYlJPZ0hFYWZLaVd1d1ZzMVdRbUJiZ0JyM2s1Rk1GLXdBWmpvZUVFNUhMMzBjNFNKaW1wT3FLbmxkUUZqMDBZTjZnYVliUldvcjRHX1A4NjI?oc=5",
+    "summary": "UAE tax 2027: What UAE businesses need to prepare for Gulf News",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-15T08:06:06+00:00",
+    "first_seen": "2026-12-16T01:58:13.715691+00:00",
+    "last_seen": "2026-12-16T01:58:20.996369+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "088529371af81434": {
+    "id": "088529371af81434",
+    "title_key": "af00d969d6cf5e1e",
+    "title": "UAE tax: E-invoicing rollout advances into next phase as businesses modernise - Arabian Business",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYm01V0VsQlBXQWVTOFBkUlFQaHVtUGRSb2x5dUNyclFyb0txWUdvVmdTZlpVZlg3Vy0yYlA5TXd0QXNnbDI0ZUtUb2Y3N2NReDcyeGtCbk52UFJGRmxzUk0wSmhjRk5FSnFjd0Y1Smt5RjA3Wm5qWUZtVVdCcHV3dFRfYkJ5a2tBdEtwVThabUZnY090V2FqaGJJaDRPdmt6cEc5Sm5TSWs3Uk5mT05ERXlfeDl0NkE?oc=5",
+    "summary": "UAE tax: E-invoicing rollout advances into next phase as businesses modernise Arabian Business",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-12-15T11:31:28+00:00",
+    "first_seen": "2026-12-16T01:58:17.358572+00:00",
+    "last_seen": "2026-12-16T01:58:17.358575+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "c6d0c8d8137de741": {
+    "id": "c6d0c8d8137de741",
+    "title_key": "0bbba4bc59022950",
+    "title": "Minor change to IFRS 18 tax charge classification proposed - Business & Accountancy Daily",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0wwTjI0RWRBV0pSb1lPTVZpQTNVeEtmcUNxSW1za2dGSGM1SWtQc0ZOMVRvVVNFVHY2TEF6ck80ajJxWndHZ1BzeHkwTjkzMmpVc0M2dlFnVEx3X0hnZW91VUZ3aFd6UU45T0U1T2ExS291UG5xNEx1Wk95MTRkQkt0YmZFX2dqWWsycFhqTG8?oc=5",
+    "summary": "Minor change to IFRS 18 tax charge classification proposed Business & Accountancy Daily",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "IFRS / Reporting"
+    ],
+    "published": "2026-12-15T07:56:51+00:00",
+    "first_seen": "2026-12-16T01:58:19.228071+00:00",
+    "last_seen": "2026-12-16T01:58:19.228074+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "e3c1529484f16246": {
+    "id": "e3c1529484f16246",
+    "title_key": "adbecb624f96b771",
+    "title": "Unlocking global tax insights: Deloitte & OECD discuss Transfer Pricing - Deloitte",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkhGdFJrMjF4VlNTRXo0RThsdnBxUi1vOTh5MHNKMHcyczNOTXZMc1hjOC1TSGtEbW5vZldOYUlCLTEyVlFQVUpobmViQVZ3VjRWd25JSjJMWTdiQ0p6UTEwaWxCUkFiUEQzRzBRZVAycXlMSlptOWpaajhxYWQwUGdRMWQ3MWNMcHlDeWJYU3NLN21EZlMyTg?oc=5",
+    "summary": "Unlocking global tax insights: Deloitte & OECD discuss Transfer Pricing Deloitte",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Transfer Pricing"
+    ],
+    "published": "2026-12-15T05:29:45+00:00",
+    "first_seen": "2026-12-16T01:58:22.809108+00:00",
+    "last_seen": "2026-12-16T01:58:22.809111+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false

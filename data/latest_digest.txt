@@ -1,62 +1,60 @@
-UAE TAX & REPORTING UPDATES — 15 December 2026
+UAE TAX & REPORTING UPDATES — 16 December 2026
 ==============================================================
 
-11 new item(s) found.
+8 new item(s) found.
+
+CORPORATE TAX
+-------------
+  UAE Corporate Tax for Companies with Foreign Clients (2026): Mainland vs Free Zone - OneSafe
+     https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1FRdEMySnh6MmxsME5Hc0JfS3llM0E5aDVwZ3l2WU91NURxSUNEWDNrNWF2bnBhMWVYb1lHazhMVHpodW9xMXJranZrVzY2bkhHbVN6SWFCSDVRSGR2ZF9aaVU4Z0dReFNObW1nWTRhbU9xS3BhWVoyM19nMkdhMGdQZkpLRjQ?oc=5
+     Source: News — UAE Corporate Tax
+
+  RAKEZ Corporate Tax and VAT Registration: Deadlines, Fees - WOW-RAK
+     https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YUl9vQ1VTUGhVaXF6NXI2QXFwM2VOWFljYXRtSHk0V0ZRdzFFN0xiSnZpZUJsY2VsSGh2dzAzcEV5RlJ1UTBUakNqMlBZc3ZfN2YxREppOG9kc1BjbTVaLUZlWFNvQQ?oc=5
+     Source: News — UAE Corporate Tax
+
+  Dubai Mainland Company Bank Account: USD Account, Mainland vs Free Zone (2026) - OneSafe
+     https://news.google.com/rss/articles/CBMicEFVX3lxTE1nQWdFSC1KblVvTHlSRk13S0REcUpQV1NkYm1OMHdkTmc0X3kyZTlkUVpjTzhaZG1ON2xIZ3pReUJwS29BQWZ2eU9PUFhUTkZmUDVadjhQLWJwbmo1b3h0NVJMZDlOZWF0TVJMbGdiSlU?oc=5
+     Source: News — UAE Corporate Tax
+
 
 VAT
 ---
-  UAE Announces New VAT Rules for Cash Payments - Bloom Pakistan
-     https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQUFCeFUzNUVnRllTSUhMX2p0SnlUcUZaTko5VTJ3QlN4V1k1ZEx5bkJyMWZ1OVhfbnJaYTVXNWdpTnBwb2pqSVI2NmVVejJteUlFN0dEZFBsVnpzYzNYUGV2MlN6b0JSaGlSc2cxZF92ME12bGF6SzBNMlI?oc=5
-     Source: News — UAE VAT
+  MIDDLE EAST TAX ALERT | UAE | Ministerial Decision No. 256 of 2026 (Cash Payments and Input Tax Recovery) - Alvarez & Marsal
+     https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUMzTzg5Z19VOFVXRDZGZFhpSEk1Ym1EU0Vma0diU1o0TWhOX1hjZURMZXctaFdaUkVnNXpDUmJicldfN2dHSmJlUzRrSVgwOTYtbko4MlZTNHpXVXpDcnRQSnVUMk5XWDVISV9Bckp3TTlDU0NJUng4R0tuaThmampoVHFHaEJNQzZDbnBNXzZrTzIyeTBpTGthdW5sV3ZWR0lhOUpIOW1Mb0FRa2drX0o0LWszdkZTeC05UExSSXE0OHNEUTBHUlJiMl81dFdKbktZNm9TTl8wMTlzRnJ4NDdMNlI?oc=5
+     Source: News — UAE Corporate Tax
+
+  RAKEZ Corporate Tax and VAT Registration: Deadlines, Fees - WOW-RAK
+     https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YUl9vQ1VTUGhVaXF6NXI2QXFwM2VOWFljYXRtSHk0V0ZRdzFFN0xiSnZpZUJsY2VsSGh2dzAzcEV5RlJ1UTBUakNqMlBZc3ZfN2YxREppOG9kc1BjbTVaLUZlWFNvQQ?oc=5
+     Source: News — UAE Corporate Tax
+
+
+TRANSFER PRICING
+----------------
+  Unlocking global tax insights: Deloitte & OECD discuss Transfer Pricing - Deloitte
+     https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkhGdFJrMjF4VlNTRXo0RThsdnBxUi1vOTh5MHNKMHcyczNOTXZMc1hjOC1TSGtEbW5vZldOYUlCLTEyVlFQVUpobmViQVZ3VjRWd25JSjJMWTdiQ0p6UTEwaWxCUkFiUEQzRzBRZVAycXlMSlptOWpaajhxYWQwUGdRMWQ3MWNMcHlDeWJYU3NLN21EZlMyTg?oc=5
+     Source: News — Big 4 UAE Tax Commentary
 
 
 E-INVOICING
 -----------
-  UAE e-invoicing: what businesses must do before go-live deadline - Gulf News
-     https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXBmb1dPZHVINFoxenV0TWVmT0JSYy00QjdWV3Z0SG1rSWFRMEJpdy1tSVdSSzhYZWprVmRxWlVacFJWRUZ5Z1R3bHl2Q0ZNU2N1M3YxOWRRSnZ0T1ZSTzlMd09YNXIxcGRtWUVqUWJTNERoV2M4Q3ZSbFVtcWpwU0o0V0wxUlZvQWJJekR2TjJNM3NHZFdvbDVEVnZrcEJOWGE4RTh6RUnSAbgBQVVfeXFMUFZjdkUzSXV6WGpjS2ZIQ3dVUGRKVXYtN25EWXpzRk1WRnRtVXhUMWJCbmRQaTBvTEV2LTBVd3A2R0lHQ3ZKRmJicU9zZ1puSG1PeDhoN3RsNXdBd1NBTmdJM0tvMWhYYjQ3X01jenhlaFVYSUhQOFZNTzhKdG05R2NmVFB5cEkxY09fc1FjMXpJM1hJTnJYOGdjY3RlODl3Vk1qODZ6ZHpMQjBxNV9zbld4ZjQtLUFFeA?oc=5
-     Source: News — UAE Corporate Tax
-
-  UAE eInvoicing goes live on 1 January 2027: Is your business ready? - Clyde & Co
-     https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlV5YzRSeUE0QnI3RTdTM1otV0dacl9POEpKUElBQk5HM25ZQ0szck5CVlRfSU1odm1YNHJTOFdQYnRlZE1CM2dmU0pRcHRiSzVoSVJvd1dLTndCbzBnQllaVGR2aGhZSU5RdmdQbUFFZXBCTWpGYWxoRGtueW1TWnBaN0cyRkhV?oc=5
+  UAE tax: E-invoicing rollout advances into next phase as businesses modernise - Arabian Business
+     https://news.google.com/rss/articles/CBMitwFBVV95cUxNYm01V0VsQlBXQWVTOFBkUlFQaHVtUGRSb2x5dUNyclFyb0txWUdvVmdTZlpVZlg3Vy0yYlA5TXd0QXNnbDI0ZUtUb2Y3N2NReDcyeGtCbk52UFJGRmxzUk0wSmhjRk5FSnFjd0Y1Smt5RjA3Wm5qWUZtVVdCcHV3dFRfYkJ5a2tBdEtwVThabUZnY090V2FqaGJJaDRPdmt6cEc5Sm5TSWs3Uk5mT05ERXlfeDl0NkE?oc=5
      Source: News — UAE E-Invoicing
 
 
 IFRS / REPORTING
 ----------------
-  Q4 2026 new IFRS® Accounting Standards and amendments: Are you ready? - kpmg.com
-     https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWdxR2JkVUE0SGdJYWNrZ2JxS0dmbGhrc0hoRExmMEUzRlBBdVZiRnhhUGpmbFMwZ3Y4Smh6S2liNTJ5dVZaVjVCQUo0WmlkUFZENThTYVBJbl9DallTQlZOempGaW5wX0x5UVhsR0dRUXRpX1h1OTdsZEJaU1dNRUszQjFPcjc3SUhLYkEwU05scXhWc0l3?oc=5
-     Source: News — IFRS Standards
-
-  IASB proposes treating certain substitute tax charges in profit-or-loss statements - Tribune Online
-     https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WWWMtWkFvU3RidDRqTllxTVhLeHFkWjlOcHhEdFZFcF9BLXZKemRpeG1ZNDh5dEFiRE5GQ3dFTF9RVVB0RWc4VlRKRU9sZDQ?oc=5
+  Minor change to IFRS 18 tax charge classification proposed - Business & Accountancy Daily
+     https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0wwTjI0RWRBV0pSb1lPTVZpQTNVeEtmcUNxSW1za2dGSGM1SWtQc0ZOMVRvVVNFVHY2TEF6ck80ajJxWndHZ1BzeHkwTjkzMmpVc0M2dlFnVEx3X0hnZW91VUZ3aFd6UU45T0U1T2ExS291UG5xNEx1Wk95MTRkQkt0YmZFX2dqWWsycFhqTG8?oc=5
      Source: News — IFRS Standards
 
 
 OTHER
 -----
-  [OFFICIAL] Mohamed bin Hadi Al Hussaini discusses closer financial and development cooperation with IFC
-     https://mof.gov.ae/en/news/mohamed-bin-hadi-al-hussaini-discusses-closer-financial-and-development-cooperation-with-ifc/
-     Source: Ministry of Finance — News
-
-  UAE eases tax audits, allows settlement of penalty disputes - https://internationalfinance.com/
-     https://news.google.com/rss/articles/CBMiogFBVV95cUxOdHE5bmVGVHNVTlJNV0M1OFR2amNqN0RDUUUxQXJrNjRzY25VSWswT1ZzZWNjQV9UUFF5dEM0Y2ROSGVvVmFVYjRSZjloX3FrUWtpXzRuYUN2RjRHekNYYlVCcWdsNS1veGhGS1lMc0lQa1pJVDdpVXBTT3VSbEFFMnlnck8zUk8xUjRzRS1pdzkwRmlaMFlxLWRQcTFVWEQ4bUE?oc=5
-     Source: News — UAE Corporate Tax
-
-  UAE Government issues Federal Decree-Law amending certain provisions of Federal Decree-Law on Tax Procedures - www.wam.ae
-     https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlRoV0dybjZtbHNkSE9UN3BGVzR1M2NzbGpQTmo2bnJuVDhLQkhtcFZMRU9HVFVROG81Vk52d01XaW9kRFJmbkE5cHh4YTM0SnFkUEZ2TnJoLTBLUFBkSU1GZDhOTE1vbk9Hd0lVY2d0M0RhTWJ0SU5CcndzcWFjNmFPcjhsTDlUU3pZWVk3UUI?oc=5
+  UAE tax 2027: What UAE businesses need to prepare for - Gulf News
+     https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1ZPLVJ3dmxFTkxlSU5rUi1iWDNnbkpua05GaVYzMFNoUzZwU2JoOTVldGUtdi1uOEpIa3gwZXNkbXhjSmJJd0FfY0RxRVBQcGc3Wkt6MFVGRk9jUUN0RGxmeHNldFRHODJmS2M4ZUZFRkgyYVVDd2NhSEFpaU40aGVsYy1zS0YwZUdIWmpwaTdVWVdNY1R0NFd4YzQwU1laRXFsUVdB0gG4AUFVX3lxTFA5RnJZQTNOSFVBVlNtWGxBemljWWEyb1JMWHlzTlpueTRfSGtzaTNWXzkxcmRFWXh1UzZJUzFkdFY3Z0pHWDN5eU9xWWxzUVJ5MTBWQnFLeFVocTRvS21iVkhzaTVTZ1ljYlJPZ0hFYWZLaVd1d1ZzMVdRbUJiZ0JyM2s1Rk1GLXdBWmpvZUVFNUhMMzBjNFNKaW1wT3FLbmxkUUZqMDBZTjZnYVliUldvcjRHX1A4NjI?oc=5
      Source: News — UAE VAT
-
-  Cross-border Corporate Structuring: A UAE Operating Plan for Tax and Compliance - Global Advisory Experts
-     https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWgyeU9MTElqUmhjanAxYXpyNVBlRF80NVhqNTg3V1pjbG1SRFY3blZjUGMzRHRZMU41V3hiVlEzRnlldTd4eVd0cFE5TTZ3Y3ZvT1NIeEQ4THZnaEV5TlViTXlsOXNzZ3drNDJsTFM0TEdjajZqMFMxZFJZVm1HaXZaaGNGUnYzTWtITGlHTkI3aWlNSjZV?oc=5
-     Source: News — UAE Transfer Pricing
-
-  Innovaccer Launches Rasd to Cut GCC Hospital Reporting From Weeks to Hours and End Manual Paperwork - Yahoo Finance
-     https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3dzMkpPUEEydjBSbHJ4RUhjTXc5cGZjb0FONWVQM0E1U1dRMUJqa0lQZlhjTmY4RHNIeEpJRUJoQ3poVmdyaERnYlhhU3V3QnJTcXQ1VHV1TnZjYnRJSkFzMnp3ajQtNDFJUTRsajZWamsydTlQZXhhQVdHYl9pSlNMd1pSUmJTUGE5ZjBncGdjMXRlS2ZWcw?oc=5
-     Source: News — UAE E-Invoicing
-
-  Emaar nears Emaar Development exit + Al Ghurair bids for control of National Cement - EnterpriseAM
-     https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXRCNGxMZWdUUE9Wb1RCMExfUnJISzlud1BzOEhBSkUzZXpkX0hOVktjYVRBa3Q0SHF5M0FZMWczS3hvYm9adENNQWkxSWJFYXU0UlczcWl0V3ZrZEZ4aVV1cGwwNGU5aDRQOWJRcEI0NU5WVmNhaHRjaUUya05Xb0FpekdTdzU4eW5NVTZhM2ZhN2VaS2ZabXhReDRaVVdMUERqRVlkZ3oza19OZERUY1I2aXN1eE5UWlE?oc=5
-     Source: News — UAE E-Invoicing
 
 
 --------------------------------------------------------------
