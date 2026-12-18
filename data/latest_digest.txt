@@ -1,61 +1,46 @@
-UAE TAX & REPORTING UPDATES — 17 December 2026
+UAE TAX & REPORTING UPDATES — 18 December 2026
 ==============================================================
 
-10 new item(s) found.
+7 new item(s) found.
 
-CORPORATE TAX
--------------
-  Pillar Two: Preparing for FY25 Compliance - Alvarez & Marsal
-     https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0JWWlN1NTh3OU5GdklqMlhMN0xIQUlRM21CSlU3M0hXSnFRQUlfbjdnc0dkSUF1WmR5N3kzU3l1NTAxdFo1R0FYVFJkRndzbkxObjB0OUlfNjBBNnJrOXU1RUdDOHdQR0dFV21iZU0zWWt6d254cll0Z216ZmU5SE9SU2tfMEpHdjRIU0FzZ3pkb0NjYllR?oc=5
-     Source: News — UAE Corporate Tax
+VAT
+---
+  UAE VAT Reference Book 2027 – Free PDF: Law, Rules, Penalties & Notes - TaxGuru
+     https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWw1OEswWlNyNXllTXMtU1l1VS13WFpQT2FqUUNzc2ZhVmRhcklFZ3lRNFBnSVFEOFdMTmd1Nk1SRmROWWdZYjQxNnNxSmRDOTNTMDZhZFh3alprRjlQLUpROXpqdWdpb0JDODlYb2hwTU4tenVaNnJ2UDBMNE5KRzlWZlhYaFZzcHNKcVVVeXluZXdHUTF2ZHIwZVNyeHZIc3ZhNWk3R1FOc3dX?oc=5
+     Source: News — UAE VAT
+
+  FTA clarifies VAT treatment of musataha contracts: Registration changes the supply date and invoicing - Emirates 24|7
+     https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT1RuNlhxakprcGtPQTlQdTlSU001d1lRaU1vbUJhTThIZmRwVE0zZHRpenJmRUdOV3E4LWFvRE1sMUtCcnN2dDdGVXktNTh5ZjdkX3hPaC1jUEZseXEzZVRRVHpYWnZjNXpHTjdWT2FXcUZEcUdDZE8zTUVlOHJtbENWbXdaTXdJOU5OYkxHYzg4NGZDZTRTVnVIVEZQQ3NlU05RRzJTaHpwSFVJcjB5eDJjYmxLX1d4SXkwc1RfOXc3aURjeWg1dGU3R2M0UjUxLXhv0gHuAUFVX3lxTE83T3N4WUplemJtTUxKWlBLdE9RcE5wbzdNdkJhd25Pc0FEQVI0Wnk4ZnpLMDU2emFZWmg3VnhrdGtuLWZFTks0S3g1cFFLVWhpc2d6TzBlT1Q2VW04bEIxT2xVLUlFdlpaUmQ4dTBTX2w2c2RGU1paQVo2OHA1WWUwUmduTFJQMTZBOTZpUXA4b19SWXoyTWpiR1Q5Qk1XemtWbUZBa0N1Uy1CZy1wNUdEUXFMWmdpNWY4bE1Pdk0yNFEyNVN4alIybnU3WGEzQ2ZGLVdyVHlFMG5nOC1MbUtITmZNSjdieFA5NjZIZ3c?oc=5
+     Source: News — UAE VAT
 
 
 TRANSFER PRICING
 ----------------
-  Advance Pricing Agreements: A proactive approach to managing transfer pricing risks and enhancing tax certainty - PwC
-     https://news.google.com/rss/articles/CBMilwFBVV95cUxOMlF3eEdNbmxudjJCM3EzOFFYMzV5eXAyR1lqNkdqWWJRSEg0ZjJFMHVRM19MQVlDZW1LTlplUTVuaDlXZ2E5X1lXUkhIQ29TQnU4YjZnQVA3d1NqdVcxc1ktYTg2UVM0aEg0eTdtYVdCWWxhdlhVeVVMLVhUYTlyb2NYaUQydjI1cS1BcHVhNEwwd3BsZmtr?oc=5
+  76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management grows: EY Survey - EY
+     https://news.google.com/rss/articles/CBMi8wFBVV95cUxON25vcmpuUTFpdGh2QjFnYWg1dHl6X3VhLWUxR0NTeHppUHJHUGd3aDNNbTI5MnFuZGxPTlRuX0FFSzRpcGlOTklleHRJUTdCZS02UmJIN21PbFRiX0hrNkdxa3RpX2VNRE9nenhkM1dROXhFVkNaZGZiU2tNNkd5c1VVT2pfcXNTU0hlUjdmaHBzZVZsb2lVWFkwM042S2lkZW1Xd095YUpUdkVjekNPUE1QeTNGODNGWERTX2dMRjlIcnVzWDVUM2h1TnF6WlJMSHNRTnJkY1hDQUtkY085RzRGTjk4RnZsZ1lZa1c5RmZlcUE?oc=5
      Source: News — Big 4 UAE Tax Commentary
-
-  76% of Indian businesses expect transfer pricing budgets to rise over next three years: EY - Big News Network.com
-     https://news.google.com/rss/articles/CBMizwFBVV95cUxNd1BESUtwUEdfN3dnWmJYUE1KcGg3Zm1Xb2hXQnRDY1NWUzhtaGZTblNCS2RrWGU0ZEgya2xqVExHUnRfSVgwVEVxWFRPUlZFd0xmVmZabzhlbnUxUjdhRTV1Nlc4bURVSUJYdlgxSnZac1VPeVRiZk1mTjJDRnlwX2hSSG83RXpMUF80MzJKTDExbHJHUHdmSjJ4UFU1c0ExQTZWZkJLck5mQUxmQV9sRGxTT1BGTjhIQmJTdUJzUjIzR1RLM2p3ZXJic2hPMjg?oc=5
-     Source: News — Big 4 UAE Tax Commentary
-
-
-E-INVOICING
------------
-  Banqup Group secures Peppol Corner 5 Access Point contrac... - London School of Business and Research (LSBR)
-     https://news.google.com/rss/articles/CBMipgJBVV95cUxQb0ZFTEJwSldpNzQ5YUF0cXlkbWladkZHbzd0QlpJNUJzWktMcW5jVWUzQUZLajVEZW5GMnpzNVZkbzlEdFZzNmdtS3c1WUFycGRpaE4xTHozRzducHAxTzhQdEFrMFEtLS1FNTJCNmMzUFhETmozYVBrYjB2QmFHaFVzbUY0dUl5WkM0ODRvYXRmRk15TVZCSzAtUUY2OVVUNTJMMGUxTU9NcmtyRHlfeGFVQUlzSlhlenZtaFFhc2JfanEyUjlJUms1a0doMDZhUWsxaTY0dXZ6d21WMnk4OWxWYWxtWW9sNWx0OEVPbmd5UkZMdWExZWc4OEVGVkk2TEVfTC1LSDlRZXl0RWhaeEMxLVNjZmh2V2h2ank0b0RPZE1uVFE?oc=5
-     Source: News — UAE E-Invoicing
 
 
 IFRS / REPORTING
 ----------------
-  IFRS 18 Is Coming: Samsung, SK, LG and Hyundai CFOs Gather as Bonus, Loan and Gift-Tax Rules Shake - BigGo Finance
-     https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2ctVmhhQ2Q1eDJlQU5Ga1pYd0RoWUw0OGhGclpaNk5rX3NBQXcxVWJmUUtGTnBRc0hPTUQ3cXVxSTJaRmgxQ3VZN0VkVm1Qbm9KWUx0LXh6OEsxSHlhNUxhcVJ5dHJwY3ZCdUEweDBCckZOT3c?oc=5
-     Source: News — IFRS Standards
-
-  Korean companies brace for IFRS 18 impact on bonuses, loans and taxes - Chosunbiz
-     https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnUxYko2R25ZYngzTnVOUGEyNFVaMmNmemI0QlhZY2dmSUhCT2xYWm1XeU80S2ZYMmh5NXFqNVVKUXJxT2s4b25xeU1ycFplZkEtYW5YQTYwQURXZlR1a1NXT24wYWdJSXR6YjhnV0RibDJSdjNrVjczSlI5SEh1OGVB0gGWAUFVX3lxTFAzc3dIQ253NnhFWlBwaW91NlR0cUl5VFBBTUw4QXRYeVpmV0JRck0xVTVtenVnOC1WX0dZTVNDUVFxUGlBbVN3VUpxZnNudEpEREdNMXo2VXVMZXEyVGw0X3lWMExqVWlHWmVSdloxeGlHMmtKYVZPUjgyRkdhM1ZBVURzRDlQMjZOcG82SmFVVGJZcXBfQQ?oc=5
+  IASB chair Sam Woods meets CFOs of Samsung Electronics, SK Group - 헤럴드경제
+     https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tNUZLMHFVTTdPOFRBTElkM1QxZjFoY2RaWXZlbDJKYzdQaGdteGg5YkJOcFNsV2h6U0p0LUI0OW5qLWhSbk9kLUlJWFJlY0ZqUmJ1MWxDNA?oc=5
      Source: News — IFRS Standards
 
 
 OTHER
 -----
-  Oman Businesses Urged to Begin Fawtara Preparations Ahead of April 2027 Rollout - Times of Oman
-     https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUxrNlZoTU01WGhuTFNuM2UxLXZLY05jUVlzTG9lYUJSWllMb25QbkYwdk9Hb1Zoa2NRQ3p0MU82cHJTTld4b2RPUGdMY1NXaUZTajNscEFOWkk0OFZMV2V6bFhHcmxFUk0xajhjR1NZRmFlZnJseklpUjJXRWg0WWthT0J0ZkN2ei1lMGJQTzRudWJ6eU0zcDZYZ1Bfb3lQVEI4eXFLSXU4YzZ3U05CMnZ2MUR2ZmRNM3kxNA?oc=5
-     Source: News — UAE E-Invoicing
+  MIDDLE EAST TAX INSIGHT | KSA | Saudi Arabia’s 15% Minimum Tax: What Businesses Need to Know - Alvarez & Marsal
+     https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc0NmWHFHVVdiUGRiTmNKdGthZGRVdVh4c2YzUnl0dFlUMjVPbnBGVGtKeDFXNjZUUDh4NGRYNmlOVWZ1Y3BuUVYzSHpjY2tmRUxjVm9OdE9EY21oVmVaWnE3UnlwTV84RjRQcFdyUGN1bmJ6ZExJT3p2N2RpODhwZl8yWW01dmVhclVEVXU0ZnozdzlfT01teDRCZ0VCY2dyeS1yVGJrTUJOUGE2QU9wUGk4SlYtSlJIak5QNFB3MXZsNUlPb0kycTdtM1Q1RWk5MUhUWQ?oc=5
+     Source: News — UAE Corporate Tax
 
-  Ajman Bank partners with Odoo on digital tools for SMEs - The Paypers
-     https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2FNdEVfUHlKcndFdjBLYV91QXVkeXVYTnFvRURHeDNBdFZBUkF6QVpIWjdLdGZoNlQwclhLQUZlWDNReEhrS19Kc3g5SU9GSjBKZnFpNHljMDBJamJ5WHl4OEJ0VWpudjZRYXpGc2VzUk9PQlEyS2N3cDRVaUhXOFpKa3V5NzhmTHZBb2lrSmpVM001dDEydUlOMlJySHM4?oc=5
-     Source: News — UAE E-Invoicing
+  How Countries Now Stack Up in OECD’s 2025 APA Statistics Report - Bloomberg Law News
+     https://news.google.com/rss/articles/CBMivgFBVV95cUxNeUVMRGMzSlBCc29UamRqVFZQRHQ2LUdUZkpaMXhxdVkxY2lLNVdwVUwtMHdQdzB1S3o0MC1obVhUSWgtajRyWEtHWExtd3EwcDlKWHNrYmlqVlpLQWNDY0RILXgyUEYxcnN0dmh4Z3FrcWlfdVNSdFBUUTJveWd0cnd4V1QwbDZGMUs3djdIeEZVSXdzN2hicXRCZl9UV2FYbkUyWVctbWVqMTRsUWJTMEc3M1VtNi1CWjB5VVFR?oc=5
+     Source: News — UAE Transfer Pricing
 
-  Dubai landlord seeks tenants’ tax details, warns of possible Ejari delays - Gulf News
-     https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjZmaUhXc3RJa2d2TUs2MTJYNEtPaUJ2UkN4NThjc0tSR29XXzZLQ1ZCN1ZBV0JHUUFfQlZ2TFF3b0hPTEdQTzQtekNVaFg3clhpUzFrSVJCanlid1ZOeko1cE5TU2hxR3pGYi1mOXZyY3A0ZjlPYmw2ekNBT1UzX2NzeE8zUUljWGg1VFJ0VVJQMWk2OWFNUDFyZWc3bURlaklOcEphMm9JQ2FJemExa1JkRF9EV05nd2o2N0swY9IB0gFBVV95cUxOck5DSUVkRzNsN0ZBbjRUUUVWWmVSYzRYTTdlV18tZnNoZHc2RXltaVd5SzZtNjYxb1dJSl9FWk1fOVUyYVExU3F4TVdyb19kdXBQcXprS1ZXM3hOTTdLQXAzdUF4dGxsaV91Wm9GdGNsSjJMVFN6RGMwTm1xUlQ3MnBZeWNKVVM4SDhZSlREMWN2QTNhTk43eHQzQUFpQnlYRFZmWXhLb3Y1U2FqMTlKVTQzckZxQmhjMnhwYXlnSFlKZ3dzbk1rXzFicWZYSFlPc3c?oc=5
-     Source: News — UAE E-Invoicing
-
-  Budget 2025 implementation bill no. 2 receives Royal Assent - EY
-     https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmJLM2U2aDc0QnBkU3NGcjRINHhOQWpzejg0NWJPU0JORkNRYnVJUGc1SGtEbkhlMjVYLXpiR193YURCU0tPeEE2eDBTdjFJYXZXT1VJZkVqMjlwYWYwVjUwNGJ2eXRaRndsY3RhUHZhcFZ2WUYtR3RMRmpZN0Nkcg?oc=5
-     Source: News — Big 4 UAE Tax Commentary
+  MPAAN elects Sanusi as president - The Nation Newspaper
+     https://news.google.com/rss/articles/CBMicEFVX3lxTE5Db0JKQ0dtMnhycEd6MF9nNGV4U25oYXV6WUhKb3FfNnRJazIxM2xjTjNXcGtwQzVDU3NLemIxQmpJUmo1MlRJS0xIR1J5cE9wWjY5TEgwVlFpT0dFeV9hVG5KWXI3ajJSUkthSkc3ZjTSAXZBVV95cUxNN0Qzc2FaSmNPc0VkUlk0NjNxLVo5YTUyR0g3NnpDX3RjaXRCZVk2VUlaT0dXMmRFanNnZ3JOR2ZjbXlwSE1CdHFtNWVHLVU5MWs5ZTJTVFYyd3BxYkpPQWdqZHpCZXZtNGZuVGJVQkxFbzI3ZXJ3?oc=5
+     Source: News — IFRS Standards
 
 
 --------------------------------------------------------------
