@@ -1,46 +1,60 @@
-UAE TAX & REPORTING UPDATES — 18 December 2026
+UAE TAX & REPORTING UPDATES — 21 December 2026
 ==============================================================
 
-7 new item(s) found.
+8 new item(s) found.
+
+CORPORATE TAX
+-------------
+  Corporate Tax Rates Around the World, 2026 - Tax Foundation
+     https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmlVZW9FLUJmYnctRXhEZmVGQ0FzVnNUUUp4TE5IM196RlFfb1BZU2dJNWlFLUxLMkZYcDJYWXZuM0h2blctcGNDVUp0dGY3YlBfNklHWUUwLVczRzRodm9XcWl0ZGJFU0hERmwzaXJKVjZidmVRT0tHV1A3WEI5a0RJejE?oc=5
+     Source: News — Big 4 UAE Tax Commentary
+
 
 VAT
 ---
-  UAE VAT Reference Book 2027 – Free PDF: Law, Rules, Penalties & Notes - TaxGuru
-     https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWw1OEswWlNyNXllTXMtU1l1VS13WFpQT2FqUUNzc2ZhVmRhcklFZ3lRNFBnSVFEOFdMTmd1Nk1SRmROWWdZYjQxNnNxSmRDOTNTMDZhZFh3alprRjlQLUpROXpqdWdpb0JDODlYb2hwTU4tenVaNnJ2UDBMNE5KRzlWZlhYaFZzcHNKcVVVeXluZXdHUTF2ZHIwZVNyeHZIc3ZhNWk3R1FOc3dX?oc=5
-     Source: News — UAE VAT
-
-  FTA clarifies VAT treatment of musataha contracts: Registration changes the supply date and invoicing - Emirates 24|7
-     https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT1RuNlhxakprcGtPQTlQdTlSU001d1lRaU1vbUJhTThIZmRwVE0zZHRpenJmRUdOV3E4LWFvRE1sMUtCcnN2dDdGVXktNTh5ZjdkX3hPaC1jUEZseXEzZVRRVHpYWnZjNXpHTjdWT2FXcUZEcUdDZE8zTUVlOHJtbENWbXdaTXdJOU5OYkxHYzg4NGZDZTRTVnVIVEZQQ3NlU05RRzJTaHpwSFVJcjB5eDJjYmxLX1d4SXkwc1RfOXc3aURjeWg1dGU3R2M0UjUxLXhv0gHuAUFVX3lxTE83T3N4WUplemJtTUxKWlBLdE9RcE5wbzdNdkJhd25Pc0FEQVI0Wnk4ZnpLMDU2emFZWmg3VnhrdGtuLWZFTks0S3g1cFFLVWhpc2d6TzBlT1Q2VW04bEIxT2xVLUlFdlpaUmQ4dTBTX2w2c2RGU1paQVo2OHA1WWUwUmduTFJQMTZBOTZpUXA4b19SWXoyTWpiR1Q5Qk1XemtWbUZBa0N1Uy1CZy1wNUdEUXFMWmdpNWY4bE1Pdk0yNFEyNVN4alIybnU3WGEzQ2ZGLVdyVHlFMG5nOC1MbUtITmZNSjdieFA5NjZIZ3c?oc=5
+  Eswatini mandates e-invoicing & real-time VAT reporting - vatcalc.com
+     https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2dmcXhFaDV0VXAxVEJzMl8xZU5mTWFiRUVoSDZpUmpQakFIYlp3ejI2azBHYmltUzJuSHlIekVEMk5jMHFWNGZwOFNYVC1uUGFJSFB5cVFac1d0b3dEZVVycmNuUC1kMF9sMXJpZzhfSGx6elV5aUk2YWVYMXdJc1UtaWJSd21ubG82WlFIanI?oc=5
      Source: News — UAE VAT
 
 
 TRANSFER PRICING
 ----------------
-  76% of India businesses expect transfer pricing budgets to rise as focus on technology and risk management grows: EY Survey - EY
-     https://news.google.com/rss/articles/CBMi8wFBVV95cUxON25vcmpuUTFpdGh2QjFnYWg1dHl6X3VhLWUxR0NTeHppUHJHUGd3aDNNbTI5MnFuZGxPTlRuX0FFSzRpcGlOTklleHRJUTdCZS02UmJIN21PbFRiX0hrNkdxa3RpX2VNRE9nenhkM1dROXhFVkNaZGZiU2tNNkd5c1VVT2pfcXNTU0hlUjdmaHBzZVZsb2lVWFkwM042S2lkZW1Xd095YUpUdkVjekNPUE1QeTNGODNGWERTX2dMRjlIcnVzWDVUM2h1TnF6WlJMSHNRTnJkY1hDQUtkY085RzRGTjk4RnZsZ1lZa1c5RmZlcUE?oc=5
+  EY: 76% of Indian businesses expect higher transfer pricing budgets | The Daily Guardian - newspaper - Magzter
+     https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3V2blRkUERJbEVzT2lldVN5NzZkTFlrZGt6UnhyYzY5QWFpRThlSG52VHpjQnQ1LTNObXhhUGJMazA5UDY5bTVUbXIxQzNiTUFMRVprU0YtRERiVGlFcnVvdFJnLU5BdmpkM3E5Q3FVTE5hV0MtMU1zWkVFTUo2c0FxMzZ3TjE3RHZ6ak1UMEhiNGRzeHhZU3dHU2lhV0tROWdpbjBvWml0U0FRWHFXbzBMZFQxLWtIZFNLcnVWM2FpZTQx?oc=5
      Source: News — Big 4 UAE Tax Commentary
+
+
+E-INVOICING
+-----------
+  Eswatini mandates e-invoicing & real-time VAT reporting - vatcalc.com
+     https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2dmcXhFaDV0VXAxVEJzMl8xZU5mTWFiRUVoSDZpUmpQakFIYlp3ejI2azBHYmltUzJuSHlIekVEMk5jMHFWNGZwOFNYVC1uUGFJSFB5cVFac1d0b3dEZVVycmNuUC1kMF9sMXJpZzhfSGx6elV5aUk2YWVYMXdJc1UtaWJSd21ubG82WlFIanI?oc=5
+     Source: News — UAE VAT
 
 
 IFRS / REPORTING
 ----------------
-  IASB chair Sam Woods meets CFOs of Samsung Electronics, SK Group - 헤럴드경제
-     https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tNUZLMHFVTTdPOFRBTElkM1QxZjFoY2RaWXZlbDJKYzdQaGdteGg5YkJOcFNsV2h6U0p0LUI0OW5qLWhSbk9kLUlJWFJlY0ZqUmJ1MWxDNA?oc=5
+  New accounting standard to redraw corporate results from FY28 - The Economic Times
+     https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXl4MXBLTERsS3lMNUdzQnpPbEJndE4wdGRJMVJVa0RPeEwyakt6bGc4alRsOGdtdzBxM25DMDVZMmhfMDJBODZJMDA5bmZXWjlaLTVNVUZzckdFLS1rakp1MXJ5OXdUeDVLZmpoa2d1dm5sTGN4NENKZmpwZG4zZUk4Zzh5Z2hNbTY0ZzNYbHVqaW9Fd2tVMzVvamJwZVVCOFA4dWFYYjFRZm9BNnoydElseFY1SU1nUzBrbTgzRmNTcFp1blJfc2drV2l0ZTZkcmQxblJUeXFETGFOLUJFeF9TV0FpTm9B0gHuAUFVX3lxTE0wYlRQT0VVRHBaLTI5UmZpREQzSE5rLXJUV3dibWE2UjdCcnduZUYwZk5BTDdlRWR1YThldnBTRU9GUzQ2RTJxZjRjWHpZQndxaXBCYnNsaWlXXzBaeTBtUjg5Xy1fSkZfMy1RbWVBYTJlN3NJVDNBamJkSVlCMWpMYWdFLXZJRkxKTFJLVnV6Z2x6Q1pYZjl2VGxBODl4UzN4MVNfZWV1NFZQOW5OMktUc2VFZ012WkZwREE2dmZuWnFQQUZPcDRGT0c3UDhlNWJPc0JuQjFhVWhOaTV0akhQak9wOGZOZGJIcUdqTlE?oc=5
      Source: News — IFRS Standards
 
 
 OTHER
 -----
-  MIDDLE EAST TAX INSIGHT | KSA | Saudi Arabia’s 15% Minimum Tax: What Businesses Need to Know - Alvarez & Marsal
-     https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc0NmWHFHVVdiUGRiTmNKdGthZGRVdVh4c2YzUnl0dFlUMjVPbnBGVGtKeDFXNjZUUDh4NGRYNmlOVWZ1Y3BuUVYzSHpjY2tmRUxjVm9OdE9EY21oVmVaWnE3UnlwTV84RjRQcFdyUGN1bmJ6ZExJT3p2N2RpODhwZl8yWW01dmVhclVEVXU0ZnozdzlfT01teDRCZ0VCY2dyeS1yVGJrTUJOUGE2QU9wUGk4SlYtSlJIak5QNFB3MXZsNUlPb0kycTdtM1Q1RWk5MUhUWQ?oc=5
-     Source: News — UAE Corporate Tax
+  Crypto Regulations in UAE- Dubai in 2026 - TradingView
+     https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1VWQ25YVG0xUUxoOG1rX3JkbmJha2hXSFRLM00tNTZCZWdsaGY0azM5TGhKd21pa1BNRWd3R0ZEdHFuYVBsQWkwSHZDODVSaUFnbXBmLWdPa2RYVjdnV29MMHFwa2EtR0hOd2JUMkZRZnRFT2diSWRtWVBmaWE3cnp2QTdPMjlUb0VXZTd2ODFTcE1qbHh5dzhMeTJNVDlv?oc=5
+     Source: News — UAE VAT
 
-  How Countries Now Stack Up in OECD’s 2025 APA Statistics Report - Bloomberg Law News
-     https://news.google.com/rss/articles/CBMivgFBVV95cUxNeUVMRGMzSlBCc29UamRqVFZQRHQ2LUdUZkpaMXhxdVkxY2lLNVdwVUwtMHdQdzB1S3o0MC1obVhUSWgtajRyWEtHWExtd3EwcDlKWHNrYmlqVlpLQWNDY0RILXgyUEYxcnN0dmh4Z3FrcWlfdVNSdFBUUTJveWd0cnd4V1QwbDZGMUs3djdIeEZVSXdzN2hicXRCZl9UV2FYbkUyWVctbWVqMTRsUWJTMEc3M1VtNi1CWjB5VVFR?oc=5
+  How Countries Now Stack Up in OECD’s 2025 APA Statistics Report - Bloomberg Tax
+     https://news.google.com/rss/articles/CBMivgFBVV95cUxOeldhQk5SaTkyOUNRc29tSjlQWmtoM0oyaWYyQ1dsZ212RllTRENMNWtTNGhPWEp3WXFIQl96X29mbWZsbW80M3ZMUUpMZWVtVTUtUHFWYUFrbktaQWF2T3NaeFZHUjRsNzdXQWl6R1BUX2hvbFFmd3IyQTB1eFAwUXF5Umk2SmUtanc0eGhBTXJOMnB5SzlCZmFUQmswOGVwSFhRZ0JvRlRsUnoxZHdIeU51STZVOEtrYVd2ZnFR?oc=5
      Source: News — UAE Transfer Pricing
 
-  MPAAN elects Sanusi as president - The Nation Newspaper
-     https://news.google.com/rss/articles/CBMicEFVX3lxTE5Db0JKQ0dtMnhycEd6MF9nNGV4U25oYXV6WUhKb3FfNnRJazIxM2xjTjNXcGtwQzVDU3NLemIxQmpJUmo1MlRJS0xIR1J5cE9wWjY5TEgwVlFpT0dFeV9hVG5KWXI3ajJSUkthSkc3ZjTSAXZBVV95cUxNN0Qzc2FaSmNPc0VkUlk0NjNxLVo5YTUyR0g3NnpDX3RjaXRCZVk2VUlaT0dXMmRFanNnZ3JOR2ZjbXlwSE1CdHFtNWVHLVU5MWs5ZTJTVFYyd3BxYkpPQWdqZHpCZXZtNGZuVGJVQkxFbzI3ZXJ3?oc=5
-     Source: News — IFRS Standards
+  UAE tax alert: ERDC R&D tax credit guide - PwC
+     https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUxJQkpjMl9pcFlNRDV2cWdWT1VQWVA1VzBSMUxBT2tuXzR1Q0JkSHBFQXA5WUdIRlZaenJNNC03SnI4YzkyT3pId0hXaFBrS3cwcFFBUkZEYnpFaVZLazh0Rzk2eWxpOF85S0ZGcERFQzdOQmlZTUhvcUxtSmh0b2VBRXFZM3RjZTFPc3ZZeWRZcXBqclc3ZVpiZmlCdzdUcjlMNW4tRFNOcFkwdm5aZGR1QVV3UQ?oc=5
+     Source: News — Big 4 UAE Tax Commentary
+
+  Why resilience must be built into the UAE's next phase of business growth - Gulf News
+     https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEM0RWV2VlhfZlpHcnk3OVlHVTFRY2NfSGlXSzVQby1rZ3YyTjlWWm03eHlwekZDaTBRTzZ4YVRaOU1uSTNiUEhzOXBnOWZzVWsyV3BWWHRIaXJ1LWo5R21qT28zakU5X1JqbXVZczFTeTF3bDd6QVFCQm9JcDVNSDQ5Q0FfQWJvS1Z0MEhxSktnc24wam1pV01EQTdmdnJsVXBPZHlUU045QUFxNTFLbHB5OXPSAcQBQVVfeXFMT2ZWY3ljTlk1LXhzX09JMnBrd1k1ZW9MMUtMYnhadC1RZjdXSWI3bFVRclM5NkRQc1BwRDl0ZVFvME1zU0ZGeFNPTDVLN2JwOF93ZEMxNzVpMHlCdzE5b0pFU05aSGJBSTM4b3hTanhaVkpBbnZRWnU3VEM1N0xDUFE3VXd4VURrbnFidjBiaERqSzA5ZUwzWHZVTUJoSUdKU21BZHVxUEtWa2NlQmw0aEZzamVWWVdTZ1ZONzlRanJ6MEp4dw?oc=5
+     Source: News — Big 4 UAE Tax Commentary
 
 
 --------------------------------------------------------------

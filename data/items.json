@@ -2753,7 +2753,7 @@
     ],
     "published": "2026-11-03T08:00:00+00:00",
     "first_seen": "2026-11-06T13:48:29.946194+00:00",
-    "last_seen": "2026-11-30T18:28:28.604292+00:00",
+    "last_seen": "2026-12-21T14:21:21.724606+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6486,7 +6486,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-09T20:01:06.760897+00:00",
-    "last_seen": "2026-12-17T12:28:28.712341+00:00",
+    "last_seen": "2026-12-21T14:20:59.347947+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -6648,7 +6648,7 @@
     ],
     "published": "2026-12-10T08:05:06+00:00",
     "first_seen": "2026-12-10T22:00:01.021701+00:00",
-    "last_seen": "2026-12-16T16:45:43.266283+00:00",
+    "last_seen": "2026-12-21T14:21:12.618454+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -6756,7 +6756,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-11T22:55:48.856407+00:00",
-    "last_seen": "2026-12-17T12:28:28.712336+00:00",
+    "last_seen": "2026-12-21T14:20:59.347943+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -7045,7 +7045,7 @@
     ],
     "published": null,
     "first_seen": "2026-12-15T00:39:43.001113+00:00",
-    "last_seen": "2026-12-17T12:28:28.712308+00:00",
+    "last_seen": "2026-12-21T14:20:59.347916+00:00",
     "domain": "mof.gov.ae",
     "read": false,
     "actioned": false
@@ -7316,7 +7316,7 @@
     ],
     "published": "2026-12-15T08:06:06+00:00",
     "first_seen": "2026-12-16T01:58:13.715691+00:00",
-    "last_seen": "2026-12-18T12:03:15.330505+00:00",
+    "last_seen": "2026-12-21T14:21:12.618426+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7352,7 +7352,7 @@
     ],
     "published": "2026-12-15T07:56:51+00:00",
     "first_seen": "2026-12-16T01:58:19.228071+00:00",
-    "last_seen": "2026-12-18T12:03:13.569273+00:00",
+    "last_seen": "2026-12-21T14:21:18.115101+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7370,7 +7370,7 @@
     ],
     "published": "2026-12-15T05:29:45+00:00",
     "first_seen": "2026-12-16T01:58:22.809108+00:00",
-    "last_seen": "2026-12-18T12:03:17.116235+00:00",
+    "last_seen": "2026-12-21T14:21:21.724618+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7408,7 +7408,7 @@
     ],
     "published": "2026-12-16T14:00:04+00:00",
     "first_seen": "2026-12-16T16:45:43.266267+00:00",
-    "last_seen": "2026-12-18T12:03:08.181297+00:00",
+    "last_seen": "2026-12-21T14:21:12.618417+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7516,7 +7516,7 @@
     ],
     "published": "2026-12-17T08:10:07+00:00",
     "first_seen": "2026-12-17T12:28:50.010235+00:00",
-    "last_seen": "2026-12-18T12:03:13.569331+00:00",
+    "last_seen": "2026-12-21T14:21:18.115109+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7534,7 +7534,7 @@
     ],
     "published": "2026-12-17T07:31:00+00:00",
     "first_seen": "2026-12-17T12:28:50.010276+00:00",
-    "last_seen": "2026-12-18T12:03:13.569262+00:00",
+    "last_seen": "2026-12-21T14:21:18.115091+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7552,7 +7552,7 @@
     ],
     "published": "2026-12-17T05:03:46+00:00",
     "first_seen": "2026-12-17T12:28:53.546101+00:00",
-    "last_seen": "2026-12-18T12:03:17.116244+00:00",
+    "last_seen": "2026-12-21T14:21:21.724640+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7588,7 +7588,7 @@
     ],
     "published": "2026-12-17T11:50:00+00:00",
     "first_seen": "2026-12-17T12:28:53.546200+00:00",
-    "last_seen": "2026-12-18T12:03:17.116308+00:00",
+    "last_seen": "2026-12-21T14:21:21.724697+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7624,7 +7624,7 @@
     ],
     "published": "2026-12-18T10:44:17+00:00",
     "first_seen": "2026-12-18T12:03:08.181344+00:00",
-    "last_seen": "2026-12-18T12:03:15.330510+00:00",
+    "last_seen": "2026-12-21T14:21:12.618421+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7678,7 +7678,7 @@
     ],
     "published": "2026-12-17T22:30:00+00:00",
     "first_seen": "2026-12-18T12:03:13.569318+00:00",
-    "last_seen": "2026-12-18T12:03:13.569320+00:00",
+    "last_seen": "2026-12-21T14:21:18.115105+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7696,7 +7696,7 @@
     ],
     "published": "2026-12-18T04:56:32+00:00",
     "first_seen": "2026-12-18T12:03:13.569360+00:00",
-    "last_seen": "2026-12-18T12:03:13.569362+00:00",
+    "last_seen": "2026-12-21T14:21:18.115154+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -7714,7 +7714,152 @@
     ],
     "published": "2026-12-18T11:48:55+00:00",
     "first_seen": "2026-12-18T12:03:17.116295+00:00",
-    "last_seen": "2026-12-18T12:03:17.116297+00:00",
+    "last_seen": "2026-12-21T14:21:21.724644+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "cd66fef97354dcce": {
+    "id": "cd66fef97354dcce",
+    "title_key": "6b57c8ba4405d65f",
+    "title": "Eswatini mandates e-invoicing & real-time VAT reporting - vatcalc.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2dmcXhFaDV0VXAxVEJzMl8xZU5mTWFiRUVoSDZpUmpQakFIYlp3ejI2azBHYmltUzJuSHlIekVEMk5jMHFWNGZwOFNYVC1uUGFJSFB5cVFac1d0b3dEZVVycmNuUC1kMF9sMXJpZzhfSGx6elV5aUk2YWVYMXdJc1UtaWJSd21ubG82WlFIanI?oc=5",
+    "summary": "Eswatini mandates e-invoicing & real-time VAT reporting vatcalc.com",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "VAT",
+      "E-Invoicing"
+    ],
+    "published": "2026-12-18T00:00:03+00:00",
+    "first_seen": "2026-12-21T14:21:12.618399+00:00",
+    "last_seen": "2026-12-21T14:21:12.618405+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "bfe3c86e6e5722cd": {
+    "id": "bfe3c86e6e5722cd",
+    "title_key": "78ad1956bf160c6c",
+    "title": "Crypto Regulations in UAE- Dubai in 2026 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1VWQ25YVG0xUUxoOG1rX3JkbmJha2hXSFRLM00tNTZCZWdsaGY0azM5TGhKd21pa1BNRWd3R0ZEdHFuYVBsQWkwSHZDODVSaUFnbXBmLWdPa2RYVjdnV29MMHFwa2EtR0hOd2JUMkZRZnRFT2diSWRtWVBmaWE3cnp2QTdPMjlUb0VXZTd2ODFTcE1qbHh5dzhMeTJNVDlv?oc=5",
+    "summary": "Crypto Regulations in UAE- Dubai in 2026 TradingView",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-21T05:35:00+00:00",
+    "first_seen": "2026-12-21T14:21:12.618447+00:00",
+    "last_seen": "2026-12-21T14:21:12.618448+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "42f687e0d82aa385": {
+    "id": "42f687e0d82aa385",
+    "title_key": "401ab28d1eaecb23",
+    "title": "How Countries Now Stack Up in OECD’s 2025 APA Statistics Report - Bloomberg Tax",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeldhQk5SaTkyOUNRc29tSjlQWmtoM0oyaWYyQ1dsZ212RllTRENMNWtTNGhPWEp3WXFIQl96X29mbWZsbW80M3ZMUUpMZWVtVTUtUHFWYUFrbktaQWF2T3NaeFZHUjRsNzdXQWl6R1BUX2hvbFFmd3IyQTB1eFAwUXF5Umk2SmUtanc0eGhBTXJOMnB5SzlCZmFUQmswOGVwSFhRZ0JvRlRsUnoxZHdIeU51STZVOEtrYVd2ZnFR?oc=5",
+    "summary": "How Countries Now Stack Up in OECD’s 2025 APA Statistics Report Bloomberg Tax",
+    "source": "News — UAE Transfer Pricing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-18T09:30:00+00:00",
+    "first_seen": "2026-12-21T14:21:14.421037+00:00",
+    "last_seen": "2026-12-21T14:21:14.421043+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "7e3619387729bb9b": {
+    "id": "7e3619387729bb9b",
+    "title_key": "671fa3225157a250",
+    "title": "New accounting standard to redraw corporate results from FY28 - The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXl4MXBLTERsS3lMNUdzQnpPbEJndE4wdGRJMVJVa0RPeEwyakt6bGc4alRsOGdtdzBxM25DMDVZMmhfMDJBODZJMDA5bmZXWjlaLTVNVUZzckdFLS1rakp1MXJ5OXdUeDVLZmpoa2d1dm5sTGN4NENKZmpwZG4zZUk4Zzh5Z2hNbTY0ZzNYbHVqaW9Fd2tVMzVvamJwZVVCOFA4dWFYYjFRZm9BNnoydElseFY1SU1nUzBrbTgzRmNTcFp1blJfc2drV2l0ZTZkcmQxblJUeXFETGFOLUJFeF9TV0FpTm9B0gHuAUFVX3lxTE0wYlRQT0VVRHBaLTI5UmZpREQzSE5rLXJUV3dibWE2UjdCcnduZUYwZk5BTDdlRWR1YThldnBTRU9GUzQ2RTJxZjRjWHpZQndxaXBCYnNsaWlXXzBaeTBtUjg5Xy1fSkZfMy1RbWVBYTJlN3NJVDNBamJkSVlCMWpMYWdFLXZJRkxKTFJLVnV6Z2x6Q1pYZjl2VGxBODl4UzN4MVNfZWV1NFZQOW5OMktUc2VFZ012WkZwREE2dmZuWnFQQUZPcDRGT0c3UDhlNWJPc0JuQjFhVWhOaTV0akhQak9wOGZOZGJIcUdqTlE?oc=5",
+    "summary": "New accounting standard to redraw corporate results from FY28 The Economic Times",
+    "source": "News — IFRS Standards",
+    "authority": "news",
+    "categories": [
+      "IFRS / Reporting"
+    ],
+    "published": "2026-12-20T16:56:42+00:00",
+    "first_seen": "2026-12-21T14:21:18.115143+00:00",
+    "last_seen": "2026-12-21T14:21:18.115145+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "fad9efe4bf8da024": {
+    "id": "fad9efe4bf8da024",
+    "title_key": "b9909041c813c4a2",
+    "title": "UAE tax alert: ERDC R&D tax credit guide - PwC",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUxJQkpjMl9pcFlNRDV2cWdWT1VQWVA1VzBSMUxBT2tuXzR1Q0JkSHBFQXA5WUdIRlZaenJNNC03SnI4YzkyT3pId0hXaFBrS3cwcFFBUkZEYnpFaVZLazh0Rzk2eWxpOF85S0ZGcERFQzdOQmlZTUhvcUxtSmh0b2VBRXFZM3RjZTFPc3ZZeWRZcXBqclc3ZVpiZmlCdzdUcjlMNW4tRFNOcFkwdm5aZGR1QVV3UQ?oc=5",
+    "summary": "UAE tax alert: ERDC R&D tax credit guide PwC",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-20T17:33:18+00:00",
+    "first_seen": "2026-12-21T14:21:21.724591+00:00",
+    "last_seen": "2026-12-21T14:21:21.724596+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "d2ca9ce9a542a8c5": {
+    "id": "d2ca9ce9a542a8c5",
+    "title_key": "8c9785df0aee7728",
+    "title": "Corporate Tax Rates Around the World, 2026 - Tax Foundation",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmlVZW9FLUJmYnctRXhEZmVGQ0FzVnNUUUp4TE5IM196RlFfb1BZU2dJNWlFLUxLMkZYcDJYWXZuM0h2blctcGNDVUp0dGY3YlBfNklHWUUwLVczRzRodm9XcWl0ZGJFU0hERmwzaXJKVjZidmVRT0tHV1A3WEI5a0RJejE?oc=5",
+    "summary": "Corporate Tax Rates Around the World, 2026 Tax Foundation",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-14T22:12:28+00:00",
+    "first_seen": "2026-12-21T14:21:21.724634+00:00",
+    "last_seen": "2026-12-21T14:21:21.724635+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "7f8a46cb8a1c3d9b": {
+    "id": "7f8a46cb8a1c3d9b",
+    "title_key": "89508912f5e80838",
+    "title": "EY: 76% of Indian businesses expect higher transfer pricing budgets | The Daily Guardian - newspaper - Magzter",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3V2blRkUERJbEVzT2lldVN5NzZkTFlrZGt6UnhyYzY5QWFpRThlSG52VHpjQnQ1LTNObXhhUGJMazA5UDY5bTVUbXIxQzNiTUFMRVprU0YtRERiVGlFcnVvdFJnLU5BdmpkM3E5Q3FVTE5hV0MtMU1zWkVFTUo2c0FxMzZ3TjE3RHZ6ak1UMEhiNGRzeHhZU3dHU2lhV0tROWdpbjBvWml0U0FRWHFXbzBMZFQxLWtIZFNLcnVWM2FpZTQx?oc=5",
+    "summary": "EY: 76% of Indian businesses expect higher transfer pricing budgets | The Daily Guardian - newspaper Magzter",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Transfer Pricing"
+    ],
+    "published": "2026-12-17T23:34:56+00:00",
+    "first_seen": "2026-12-21T14:21:21.724671+00:00",
+    "last_seen": "2026-12-21T14:21:21.724672+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "99135b20578ce29e": {
+    "id": "99135b20578ce29e",
+    "title_key": "a9ebbcf6d4eabed3",
+    "title": "Why resilience must be built into the UAE's next phase of business growth - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEM0RWV2VlhfZlpHcnk3OVlHVTFRY2NfSGlXSzVQby1rZ3YyTjlWWm03eHlwekZDaTBRTzZ4YVRaOU1uSTNiUEhzOXBnOWZzVWsyV3BWWHRIaXJ1LWo5R21qT28zakU5X1JqbXVZczFTeTF3bDd6QVFCQm9JcDVNSDQ5Q0FfQWJvS1Z0MEhxSktnc24wam1pV01EQTdmdnJsVXBPZHlUU045QUFxNTFLbHB5OXPSAcQBQVVfeXFMT2ZWY3ljTlk1LXhzX09JMnBrd1k1ZW9MMUtMYnhadC1RZjdXSWI3bFVRclM5NkRQc1BwRDl0ZVFvME1zU0ZGeFNPTDVLN2JwOF93ZEMxNzVpMHlCdzE5b0pFU05aSGJBSTM4b3hTanhaVkpBbnZRWnU3VEM1N0xDUFE3VXd4VURrbnFidjBiaERqSzA5ZUwzWHZVTUJoSUdKU21BZHVxUEtWa2NlQmw0aEZzamVWWVdTZ1ZONzlRanJ6MEp4dw?oc=5",
+    "summary": "Why resilience must be built into the UAE's next phase of business growth Gulf News",
+    "source": "News — Big 4 UAE Tax Commentary",
+    "authority": "commentary",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-20T20:00:00+00:00",
+    "first_seen": "2026-12-21T14:21:21.724692+00:00",
+    "last_seen": "2026-12-21T14:21:21.724693+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
