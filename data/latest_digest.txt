@@ -1,60 +1,75 @@
-UAE TAX & REPORTING UPDATES — 21 December 2026
+UAE TAX & REPORTING UPDATES — 22 December 2026
 ==============================================================
 
-8 new item(s) found.
-
-CORPORATE TAX
--------------
-  Corporate Tax Rates Around the World, 2026 - Tax Foundation
-     https://news.google.com/rss/articles/CBMihAFBVV95cUxPZmlVZW9FLUJmYnctRXhEZmVGQ0FzVnNUUUp4TE5IM196RlFfb1BZU2dJNWlFLUxLMkZYcDJYWXZuM0h2blctcGNDVUp0dGY3YlBfNklHWUUwLVczRzRodm9XcWl0ZGJFU0hERmwzaXJKVjZidmVRT0tHV1A3WEI5a0RJejE?oc=5
-     Source: News — Big 4 UAE Tax Commentary
-
-
-VAT
----
-  Eswatini mandates e-invoicing & real-time VAT reporting - vatcalc.com
-     https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2dmcXhFaDV0VXAxVEJzMl8xZU5mTWFiRUVoSDZpUmpQakFIYlp3ejI2azBHYmltUzJuSHlIekVEMk5jMHFWNGZwOFNYVC1uUGFJSFB5cVFac1d0b3dEZVVycmNuUC1kMF9sMXJpZzhfSGx6elV5aUk2YWVYMXdJc1UtaWJSd21ubG82WlFIanI?oc=5
-     Source: News — UAE VAT
-
-
-TRANSFER PRICING
-----------------
-  EY: 76% of Indian businesses expect higher transfer pricing budgets | The Daily Guardian - newspaper - Magzter
-     https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3V2blRkUERJbEVzT2lldVN5NzZkTFlrZGt6UnhyYzY5QWFpRThlSG52VHpjQnQ1LTNObXhhUGJMazA5UDY5bTVUbXIxQzNiTUFMRVprU0YtRERiVGlFcnVvdFJnLU5BdmpkM3E5Q3FVTE5hV0MtMU1zWkVFTUo2c0FxMzZ3TjE3RHZ6ak1UMEhiNGRzeHhZU3dHU2lhV0tROWdpbjBvWml0U0FRWHFXbzBMZFQxLWtIZFNLcnVWM2FpZTQx?oc=5
-     Source: News — Big 4 UAE Tax Commentary
-
+15 new item(s) found.
 
 E-INVOICING
 -----------
-  Eswatini mandates e-invoicing & real-time VAT reporting - vatcalc.com
-     https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2dmcXhFaDV0VXAxVEJzMl8xZU5mTWFiRUVoSDZpUmpQakFIYlp3ejI2azBHYmltUzJuSHlIekVEMk5jMHFWNGZwOFNYVC1uUGFJSFB5cVFac1d0b3dEZVVycmNuUC1kMF9sMXJpZzhfSGx6elV5aUk2YWVYMXdJc1UtaWJSd21ubG82WlFIanI?oc=5
-     Source: News — UAE VAT
+  [OFFICIAL] Ministry of Finance Issues a Decision to Introduce Amendments to the Electronic Invoicing System Provisions to Address Specific Business Scenarios
+     https://mof.gov.ae/en/news/ministry-of-finance-issues-a-decision-to-introduce-amendments-to-the-electronic-invoicing-system-provisions-to-address-specific-business-scenarios/
+     Source: Ministry of Finance — News
+
+  UAE revises e-invoicing rules, excludes more transactions - Gulf News
+     https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVFrS1FaYnNSYUtoeGU3eGV5SVluaGgtcm9hTlRNd216cVBjWldFbVkxN3ZYdzdtQUk4M0VNWFFDSUNPTm1LZkVjWGVhSFZQdWJ3REUyRzYwTlZBMGxnVjJGb1VuOWxpZmUzdFJkQS1WaVRobjc5c3dnQ25yTlpsbElWRFZDb3QyZHNjWVRGd3lXY1k1bVlwaXFPM0dOZ2pwaWJ3VTVCQUdRR1nSAb4BQVVfeXFMTjNjdC1NNUxKUFVzd1lWdzMwTkdHQ3N0SlNZZnVJTlRsdjAxckRDWkREdm5aZGlYWUtLWEtnbExIOEtSZjg0dGFteUVDOGVTaGpzYkJ0anhxZVQ1aEZLdk5LVDByV1p6QVRMRXY4TTcwOG9GaWgtNWVNN3FqQnJKNXJDQkZuTkxScEliS3M2eUdzcVlndnJiVkk4QWZaNzNyV09UOWJQQTZ1TnRPNmNtVDk5Y1BoZjczWmlqNW5Ldw?oc=5
+     Source: News — UAE Corporate Tax
+
+  UAE announces new electronic invoicing rules and exemptions ahead of 2027 - Arabian Business
+     https://news.google.com/rss/articles/CBMiswFBVV95cUxPRzNkTDdLZ2IxX1RBVkx6dHVzblVDSnp1M1VKSEoyY0ZOMGN3RmRsaWtjUmNmdzRORW4tS0sxbE9xVERjTENub3ZPTUNHbllCRXp4REQzaDQwMXoyLXF2Z2FpUjY3c2pJeXBnWF9TbnoyVG9jNjM1eFMzdVA4eXl4akV2dEVZcWZDYk43SU5kN1RiRDgwT2kwblBwTVFwM2FhajdaZEVjMHAzdnRKUVJGckhCTQ?oc=5
+     Source: News — UAE E-Invoicing
+
+  Ministry of Finance issues decision to amend electronic invoicing system provisions - Emirates 24|7
+     https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTG1BOUhaWnVNY1BwOFVDY1hxeTcxd1BRZGRDRmM2bDhoWDBvZ0E5QUxwYnFnQU8wMGp5NXJtSmpJZkZxZlFyNmpQczQ3ZXB2OGIwZ1htN3JVZ1QyZzJHV043OXc4cmhfTHdQUkZnU1BlM3ZickVNWDJPS2o1MXBGdG1fWktSVmY5VHo5XzZiWnVrSUNvY3YxQ2gzYl91R1VxZ2JkNFNjU1BlNUxDMWxYcEhIXzlCLW9VajJaZXJheHBna3Y4UHlIYnVMOHpROXhqVW5ZUVp3T3RQU1kzVnFQazZSd0pRSlgtLWtDMUxMaGlEWnFFRHRj0gGSAkFVX3lxTE9CSHduakJFVFpyRjhjY2t0cnNJWWxuTDBUX2s0TUN6WFhSR3FBMVhfSk5KQmd3SFlVc1E5dTJFZlI3OVhZeG1rcy1nX2tNMEd6alkzOTFCS2xVSVhlWHNJclF4OFM5cTRpOVk0QXRYb0twTWlObkMtNDc2aTd2RTZWWXdlNmp4THd4QldrczRhMUk3VV9HOHM4UUQ1ZHk3V0Vzd2pYYjgyS3B4N1pGaHdhOGc1SlhFUjh1QXJjNWQ4TG5LcDM2SlpmZC1rZUgzcFZJa2xySGI5bk9XYVpCRkQ4cTVZZUI5cVRCUDFsenFQdTF5X2tnVU1pSm5temNvRy05LUdTN0VjNUVpN29QUkdORmc?oc=5
+     Source: News — UAE E-Invoicing
+
+  UAE makes key changes to e-invoicing rules: Businesses get new exemptions - Gulf Business
+     https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFc4RHRIYkd4eUVhY3pmS3ZmY3pTMWpQZ01vV1RWNUNLSGNlRTM4VE1rYmRLY0dJRDhQRGpldjhmWjJOcDc3aWpiS09CNkN1RzExS0s0dVMxY1hjOU9mSUhmNGNqQ3FjdmllS2JsaEVUSGNmM0Q2ZnZXLUVDS21aMkU3bHkybzRERHRtYjlKWWhNMnNMWDJEMXdYSjVranVKVmdxWlFHV29OOUVlRTM5a2kxTQ?oc=5
+     Source: News — UAE E-Invoicing
+
+  Ministry of Finance issues a decision to introduce amendments to the electronic invoicing system provisions to address specific business scenarios - Zawya
+     https://news.google.com/rss/articles/CBMiswJBVV95cUxNbnpYaThWMG41Z1ZsT2IwOVRoYVBRS2ZPYzNHeU5JZ0ZFTUI5ZWMyTDJfNUFqOWtTLTRPWVg5MmFWeTVsaTl1QUF2bVZWNG1NQzNrRzB4QllHNUM1M0JVcHktVWVQOTRyV2pEOGwyOWhTcmktU2dwcXZfOFlWRllUS2IzYVY3bDBtNl83b2ZiWk00Y0wxblhmYUludU9Za2ZaOE5SQUV3dnZJclpDQ3pwb0JsQWhVZ3FVT2pHUkk1UmNpcXpsV3FLM2Mza1RlTGU5US1BcGM0aU01UGRtSWVLTDFnWmJRMkRyejI2UGFhWVlIZnphSE82Z2FtcTZ5djhYWEpwRURUODN2akxHMVl6RjI5dUsyOTVPNEhvYkYwbnZHNGE5SXVkZ29SRnFkUUhHb3gw?oc=5
+     Source: News — UAE E-Invoicing
+
+  # E-Invoicing Is Not a Tax Burden – It Is a Cash Flow Lifeline for UAE Businesses - Mena FN
+     https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXBBREJVTTZKdm5iNUJVdmpYa1pDTTB3bFJzbEl1c0V4WTQzWEpVeDFpN2ZWREtxTEVrUVRFZjNJYTFNRlRkQjE2VnVpLTNwa2EzVGxTUzU4am9vR0gzV0lXUDFDRUZIT3pxYzVQaHg0eUlsQ1BvcTZSakVvY2lwWlZDTENLcWNKZ1VlVDk0NHI1TmRCYUFabXM1RFN6ckxnbGUtSmJjQzZ4dmc?oc=5
+     Source: News — UAE E-Invoicing
 
 
 IFRS / REPORTING
 ----------------
-  New accounting standard to redraw corporate results from FY28 - The Economic Times
-     https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXl4MXBLTERsS3lMNUdzQnpPbEJndE4wdGRJMVJVa0RPeEwyakt6bGc4alRsOGdtdzBxM25DMDVZMmhfMDJBODZJMDA5bmZXWjlaLTVNVUZzckdFLS1rakp1MXJ5OXdUeDVLZmpoa2d1dm5sTGN4NENKZmpwZG4zZUk4Zzh5Z2hNbTY0ZzNYbHVqaW9Fd2tVMzVvamJwZVVCOFA4dWFYYjFRZm9BNnoydElseFY1SU1nUzBrbTgzRmNTcFp1blJfc2drV2l0ZTZkcmQxblJUeXFETGFOLUJFeF9TV0FpTm9B0gHuAUFVX3lxTE0wYlRQT0VVRHBaLTI5UmZpREQzSE5rLXJUV3dibWE2UjdCcnduZUYwZk5BTDdlRWR1YThldnBTRU9GUzQ2RTJxZjRjWHpZQndxaXBCYnNsaWlXXzBaeTBtUjg5Xy1fSkZfMy1RbWVBYTJlN3NJVDNBamJkSVlCMWpMYWdFLXZJRkxKTFJLVnV6Z2x6Q1pYZjl2VGxBODl4UzN4MVNfZWV1NFZQOW5OMktUc2VFZ012WkZwREE2dmZuWnFQQUZPcDRGT0c3UDhlNWJPc0JuQjFhVWhOaTV0akhQak9wOGZOZGJIcUdqTlE?oc=5
+  Saica issues revised headline earnings circular to align with IFRS 18 - Bizcommunity
+     https://news.google.com/rss/articles/CBMitAFBVV95cUxQdjFTeFV0RDNORnpXSWZrU1RXalpPRzh4d0ctYkVmNjVUSGdNSFhpS292TW9oZ1Qxd1JhOEY2Vnp5a3hka0pXeDhsUm50VjJJTVFrRjhhNEVHamFGeEE4V1l5a19wcDhqRVlQVnRPU0FUX2dzckNUVTNhTzY4MTl6MUlsc0RzMTNMYm83MzJ2RXdBRnhkMWctNC1RQ2pLdGNtRjVhYVRRcGpmdEVMQzAxaVJiMkM?oc=5
      Source: News — IFRS Standards
 
 
 OTHER
 -----
-  Crypto Regulations in UAE- Dubai in 2026 - TradingView
-     https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1VWQ25YVG0xUUxoOG1rX3JkbmJha2hXSFRLM00tNTZCZWdsaGY0azM5TGhKd21pa1BNRWd3R0ZEdHFuYVBsQWkwSHZDODVSaUFnbXBmLWdPa2RYVjdnV29MMHFwa2EtR0hOd2JUMkZRZnRFT2diSWRtWVBmaWE3cnp2QTdPMjlUb0VXZTd2ODFTcE1qbHh5dzhMeTJNVDlv?oc=5
-     Source: News — UAE VAT
+  GCC tax changes: Major reforms to expect in 2027 - Arabian Business
+     https://news.google.com/rss/articles/CBMia0FVX3lxTE85VjRfeGExbkdJZWVUYVdtbV9Dd3lCS0VObFhxOXF1V2p0VFdCbzlTS0U3SHhOZmN6WE54UmwyRUE2S2lzdC1CMFlpV19wSFBXaGFEaHhOOWstTE92dTcxU1lmZmNRcS1Fdm1v?oc=5
+     Source: News — UAE Corporate Tax
 
-  How Countries Now Stack Up in OECD’s 2025 APA Statistics Report - Bloomberg Tax
-     https://news.google.com/rss/articles/CBMivgFBVV95cUxOeldhQk5SaTkyOUNRc29tSjlQWmtoM0oyaWYyQ1dsZ212RllTRENMNWtTNGhPWEp3WXFIQl96X29mbWZsbW80M3ZMUUpMZWVtVTUtUHFWYUFrbktaQWF2T3NaeFZHUjRsNzdXQWl6R1BUX2hvbFFmd3IyQTB1eFAwUXF5Umk2SmUtanc0eGhBTXJOMnB5SzlCZmFUQmswOGVwSFhRZ0JvRlRsUnoxZHdIeU51STZVOEtrYVd2ZnFR?oc=5
-     Source: News — UAE Transfer Pricing
+  Avyanco Outlines Key Regulatory and Digital Drivers Behind Dubai Business Formation - USA Today
+     https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWnlVY2ZSaFRJUGIyRlJiQjNSNVprYVBIMXV1R08zc3liSk1yQjRTX3FkUVkwQ1Bnc1BqV3kzdXJEZDdPMG05UDVET3UxQ2JXeG5BNEpJbnFHdlRwS3VROWNaUFNrVF9qNVdFQVZrajRPN2p4WEVuQ0JuYmxZSmhKcHUtU1FxQ2prbTRfcXJrS1BMNXJXb21jak1LYzZxd3dkTTUzaUxORGhrUVBpaGx4aGtMWG5uazhOblF2dlVhdGJESVphVmVsa1dDLWJsR3ot?oc=5
+     Source: News — UAE Corporate Tax
 
-  UAE tax alert: ERDC R&D tax credit guide - PwC
-     https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUxJQkpjMl9pcFlNRDV2cWdWT1VQWVA1VzBSMUxBT2tuXzR1Q0JkSHBFQXA5WUdIRlZaenJNNC03SnI4YzkyT3pId0hXaFBrS3cwcFFBUkZEYnpFaVZLazh0Rzk2eWxpOF85S0ZGcERFQzdOQmlZTUhvcUxtSmh0b2VBRXFZM3RjZTFPc3ZZeWRZcXBqclc3ZVpiZmlCdzdUcjlMNW4tRFNOcFkwdm5aZGR1QVV3UQ?oc=5
-     Source: News — Big 4 UAE Tax Commentary
+  New UAE laws and rules in 2027: 15 major changes you need to know - Gulf News
+     https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1JMSFBIZXY0T2lweS1GYnRvaTFMaGEzN3pXa3VQNlJMb041YzFaMXdfdVFNRlJucEV4eDBwd0xIX2N0MHJUT2lQaEZRdDZudmJEZTExLWhIaXdvdkpUd0I3eW90VHo4Rk1GR2NURGh1OHFyY3EtTlVsV2Mxc0hvZHNoNWdrSW5GQ2dFc0xFcGdKNHc0eDdsVk1uc9IBqwFBVV95cUxOdmJRRzdjejBkeXhIbVl6LTdMb0h5cGNyZ0lRaW1TUVc1UzlYR2Q1Vk8wUmQzampLaFVldm9jRE9ZYWQ1ZFFMV1FERW5wUG5QcXYyNC1KVnVia1RDZWVqVVBJb0JYRWdmcFZNSXlpV01hZlZFbTREenpCb25lZXpWV2djZGc5cWJfdFVIS1dfN19CcEhJYU52XzVaTFRSTkM0RTJETFZRWFYyakE?oc=5
+     Source: News — UAE Corporate Tax
 
-  Why resilience must be built into the UAE's next phase of business growth - Gulf News
-     https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEM0RWV2VlhfZlpHcnk3OVlHVTFRY2NfSGlXSzVQby1rZ3YyTjlWWm03eHlwekZDaTBRTzZ4YVRaOU1uSTNiUEhzOXBnOWZzVWsyV3BWWHRIaXJ1LWo5R21qT28zakU5X1JqbXVZczFTeTF3bDd6QVFCQm9JcDVNSDQ5Q0FfQWJvS1Z0MEhxSktnc24wam1pV01EQTdmdnJsVXBPZHlUU045QUFxNTFLbHB5OXPSAcQBQVVfeXFMT2ZWY3ljTlk1LXhzX09JMnBrd1k1ZW9MMUtMYnhadC1RZjdXSWI3bFVRclM5NkRQc1BwRDl0ZVFvME1zU0ZGeFNPTDVLN2JwOF93ZEMxNzVpMHlCdzE5b0pFU05aSGJBSTM4b3hTanhaVkpBbnZRWnU3VEM1N0xDUFE3VXd4VURrbnFidjBiaERqSzA5ZUwzWHZVTUJoSUdKU21BZHVxUEtWa2NlQmw0aEZzamVWWVdTZ1ZONzlRanJ6MEp4dw?oc=5
-     Source: News — Big 4 UAE Tax Commentary
+  Ten new UAE laws in 2027 that everybody should know about - The National
+     https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0J5NGlTS1R4eTZkQ1g2WmcxUDRoOU9WSjZCbkVmd3ZNTXdXVEdLVFJ2WG9jMXBlMmtKb2p5UGlxSUUzSEhsNjJtNFE2NXhaX3dLMXVjVVV6R2p1cy1yTFU4LXRMbGFlVHg4RFBzNW82VklFUHJYcDBVMlktaGtKX3VDRlMtc1FvUzVEd1hCTmwwd0VWaFZOMjUxVHNGZ0M1eS0xcUZlSmM3R2lRVWNz?oc=5
+     Source: News — UAE E-Invoicing
+
+  UAE President holds phone call with Colombian President - برق الإمارات
+     https://news.google.com/rss/articles/CBMimAFBVV95cUxOb252ZmxFYXo2ZFMzOGpob0oyLUxDOWgyY3VFLUV6LVV2Y1Zodnl3WkNmTUdBeTJJRzNSMnZjQ1p6UkR6LUlXWDZMSUZjaVlJYkROTmo2cWNLV2p1d29aczNvM2lZYlREbjM0TTZqa01YQVNWbjJ0T0xlTzN5eDVZUVMxdUlqZHQ2RUxDVG93ajRrdmFzdEZYZg?oc=5
+     Source: News — UAE E-Invoicing
+
+  Khaled bin Mohamed bin Zayed offers condolences on passing of Mohamed Abdulla Alalkeem Alzaabi - برق الإمارات
+     https://news.google.com/rss/articles/CBMizAFBVV95cUxNWUlOOEF2V1l0V0ZzZ3FBemJ5cUY0RkZmckVUbzVobUhzbEVxb2NLYmhyRFdHM3liZ0JKWXJoekpGUUFxMzBpNVoybXVfZFFlWFRHbFNNSTBsV2Y1QVJpd3F6RHRmRU0ySmc5dTl5TFA2bWRwSW1lSlY3aDRmemhIY3ktN2ZkZHo4S2NaY1hvTlVIOFFxa0paU3F6TlNHYWs0a1FjS3g5UE9iQ2lTVDFlSjY5YTk4WUE2TWRDdVRGYTBBVm1qTWxHdzV6Smk?oc=5
+     Source: News — UAE E-Invoicing
+
+  NRI Tax Return: How to Correct Wrong Capital Gains Exemption Claims Under India-UAE Tax Treaty - LiveChennai
+     https://news.google.com/rss/articles/CBMiekFVX3lxTE00a0FtVlktNTQweUlBOWxabDBNWDRBSWxvcUZYUVRfbzExZXZKTFpadUF4Wm9jN2JzcktvSFl3YXg5c3JidGt5SUtHOFFTbzNlYWhjeDNfTVBXbkVJOXRyZVYxMi1HazMwRlBsQklySWt4b0R0NmxvV0Vn?oc=5
+     Source: News — FTA Announcements
 
 
 --------------------------------------------------------------
