@@ -7967,7 +7967,7 @@
     ],
     "published": "2026-12-21T18:44:26+00:00",
     "first_seen": "2026-12-22T13:33:03.415091+00:00",
-    "last_seen": "2026-12-23T13:10:29.106617+00:00",
+    "last_seen": "2026-12-28T15:42:13.984243+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8147,7 +8147,7 @@
     ],
     "published": "2026-12-23T11:09:44+00:00",
     "first_seen": "2026-12-23T13:10:23.838057+00:00",
-    "last_seen": "2026-12-25T13:07:04.144377+00:00",
+    "last_seen": "2026-12-28T15:42:08.646361+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8183,7 +8183,7 @@
     ],
     "published": "2026-12-23T10:17:01+00:00",
     "first_seen": "2026-12-23T13:10:23.838124+00:00",
-    "last_seen": "2026-12-25T13:07:04.144448+00:00",
+    "last_seen": "2026-12-28T15:42:08.646410+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8238,7 +8238,7 @@
     ],
     "published": "2026-12-23T00:00:46+00:00",
     "first_seen": "2026-12-23T13:10:29.106677+00:00",
-    "last_seen": "2026-12-24T13:17:59.183352+00:00",
+    "last_seen": "2026-12-28T15:42:13.984254+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8292,7 +8292,7 @@
     ],
     "published": "2026-12-23T13:58:46+00:00",
     "first_seen": "2026-12-24T13:17:54.011873+00:00",
-    "last_seen": "2026-12-25T13:07:04.144152+00:00",
+    "last_seen": "2026-12-28T15:42:17.559492+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8328,7 +8328,7 @@
     ],
     "published": "2026-12-24T00:44:00+00:00",
     "first_seen": "2026-12-24T13:17:54.011960+00:00",
-    "last_seen": "2026-12-25T13:07:04.144459+00:00",
+    "last_seen": "2026-12-28T15:42:17.559559+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8364,7 +8364,7 @@
     ],
     "published": "2026-12-25T03:48:20+00:00",
     "first_seen": "2026-12-25T13:07:04.144360+00:00",
-    "last_seen": "2026-12-25T13:07:05.979136+00:00",
+    "last_seen": "2026-12-28T15:42:17.559501+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8401,7 +8401,7 @@
     ],
     "published": "2026-12-25T09:29:33+00:00",
     "first_seen": "2026-12-25T13:07:04.144437+00:00",
-    "last_seen": "2026-12-25T13:07:04.144440+00:00",
+    "last_seen": "2026-12-28T15:42:13.984370+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8437,7 +8437,7 @@
     ],
     "published": "2026-12-23T07:17:37+00:00",
     "first_seen": "2026-12-25T13:07:05.979198+00:00",
-    "last_seen": "2026-12-25T13:07:05.979200+00:00",
+    "last_seen": "2026-12-28T15:42:13.984374+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
@@ -8455,7 +8455,295 @@
     ],
     "published": "2026-12-25T09:58:27+00:00",
     "first_seen": "2026-12-25T13:07:05.979241+00:00",
-    "last_seen": "2026-12-25T13:07:05.979243+00:00",
+    "last_seen": "2026-12-28T15:42:10.432435+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "194cb6cac044ea29": {
+    "id": "194cb6cac044ea29",
+    "title_key": "e9362ea4e9089dff",
+    "title": "Ministry of Finance launches ‘Punch-In’ feature and rolls it out in cooperation with the General Civil Aviation Authority",
+    "url": "https://mof.gov.ae/en/news/ministry-of-finance-launches-punch-in-feature-and-rolls-it-out-in-cooperation-with-the-general-civil-aviation-authority/",
+    "summary": "",
+    "source": "Ministry of Finance — News",
+    "authority": "official",
+    "categories": [
+      "Other"
+    ],
+    "published": null,
+    "first_seen": "2026-12-28T15:41:57.048407+00:00",
+    "last_seen": "2026-12-28T15:41:57.048426+00:00",
+    "domain": "mof.gov.ae",
+    "read": false,
+    "actioned": false
+  },
+  "2d42f4fdde068522": {
+    "id": "2d42f4fdde068522",
+    "title_key": "9de7a12a49ebc6b5",
+    "title": "UAE Updates Scope of Zero-Rated VAT Treatment for Medical Products",
+    "url": "https://mof.gov.ae/en/news/uae-updates-scope-of-zero-rated-vat-treatment-for-medical-products/",
+    "summary": "",
+    "source": "Ministry of Finance — News",
+    "authority": "official",
+    "categories": [
+      "VAT"
+    ],
+    "published": null,
+    "first_seen": "2026-12-28T15:41:57.048472+00:00",
+    "last_seen": "2026-12-28T15:41:57.048475+00:00",
+    "domain": "mof.gov.ae",
+    "read": false,
+    "actioned": false
+  },
+  "396c378504ed4188": {
+    "id": "396c378504ed4188",
+    "title_key": "f1f14325296f483e",
+    "title": "Younis Haji AlKhoori: ‘Year of Resilience’ to boost government efficiency and support proactive initiatives",
+    "url": "https://mof.gov.ae/en/news/younis-haji-alkhoori-year-of-resilience-to-boost-government-efficiency-and-support-proactive-initiatives/",
+    "summary": "",
+    "source": "Ministry of Finance — News",
+    "authority": "official",
+    "categories": [
+      "Other"
+    ],
+    "published": null,
+    "first_seen": "2026-12-28T15:41:57.048517+00:00",
+    "last_seen": "2026-12-28T15:41:57.048519+00:00",
+    "domain": "mof.gov.ae",
+    "read": false,
+    "actioned": false
+  },
+  "eba4fe8bf4f8fe01": {
+    "id": "eba4fe8bf4f8fe01",
+    "title_key": "7c836e0520a77ba6",
+    "title": "UAE corporate tax: Foreign airlines, shipping firms must meet key condition for exemption - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUElvMzhZbmhyb0J3Z1lxUWRnOUVUcDE2Wmo2bFNOQ2lkN1cybmhjZXhBeGhUeHpzdlZkVTdGSDFMNk1fUEQwZTNrZ1NqYW5pT0NFdlFreWdjaVpXdmZoWTZlYjFibVhXVEh6UTVEWVQ3OE1wbE5Ea1RQMnZCOTktZmhGemFBbmZwNUtQamUtbE1qamtNaERwbDI0cGNxcDNTUlViMmI2UU83MVZqWmVVdHhNUU9VYS1USF9td2pRSHU1NGxzWGpkMnNCcFhScXRtZUx4ctIB5wFBVV95cUxQRTYwOVJYOUc4RnlXdzdGdVFKTkJNNjNPVXRBWEExM2dNanZCNEJJSXpHOUlEbFEyOVVzM080cjVxYzdsSjdCWWhFWWtuV1VVTGxIdWZLWFRObUgyVGExWk1zMWNmR2tFTHllc0lENTFiMEx2NURrbG1nYTM2X3FKOGVNVXBDM0VudEtUNVB1ejVUanlOcG1Bd2oxWTFNbVZmOHg3SngwdmFkSVJvZlFOUDA4Wlc1V2tkcXVIVTFwUUdmeWUtT0J0UHZyclZnUzMwUnRkdGtOZ1hvRE10MVNodko3TjVHcWs?oc=5",
+    "summary": "UAE corporate tax: Foreign airlines, shipping firms must meet key condition for exemption Gulf News",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Corporate Tax"
+    ],
+    "published": "2026-12-28T10:06:24+00:00",
+    "first_seen": "2026-12-28T15:42:08.646346+00:00",
+    "last_seen": "2026-12-28T15:42:08.646349+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "2e9564ba17a7e78f": {
+    "id": "2e9564ba17a7e78f",
+    "title_key": "5cf13035f570b6b5",
+    "title": "UAE tax revenues cover 71% of government spending, nearly triple 2016 level - Emirates 24|7",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JURmYzUEpKVnE2ZDZHc1ZmR1g0X1FZU0kzX201UnRoSUdBOV9jRE03NXNlNWI5RWVXcEMzdjVLYTEzVC1NWUQxZExKWE1vTjJZcmdzMi1adnhSZTNvdmN6d2tjUWJSRlBQY084WnF3TmVLNTVqVG95ckJxdDEtTC14R0V6Q0ZESUItdTNGRWdHS3JEZmI4OWY2TFdNT1FVWU9pOFVTdFNsRWpCQ1BXOS1uSHBXZ9IB0AFBVV95cUxQM0pkX2ZSaW1RQWlSdzdGUmUxUkl6alRSRjRhX0ZSbmFNZ0taeHhEVFNVMGpDODFELUIwZmFKWURSSVRZdEhPZDYwVkJsa3pNQndvOVdlQUFSS2JHZnZSRmRPaUVLZ1VvbGNxRlBnWVBTRk1fTVhjQnNPY21LY1dCcUwyNXFlTUYyazlJWE1RV2Yxa093Q0kwdGhnZDA2eHZ3ZEk5WGtwckdmOE05MzBwTVd4c2xlbEdFTjh6WXd4TG5NR3hJX1Zpei1EQjZkOWk5?oc=5",
+    "summary": "UAE tax revenues cover 71% of government spending, nearly triple 2016 level Emirates 24|7",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-28T10:27:00+00:00",
+    "first_seen": "2026-12-28T15:42:08.646394+00:00",
+    "last_seen": "2026-12-28T15:42:08.646396+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "251e581c1bdc235a": {
+    "id": "251e581c1bdc235a",
+    "title_key": "3d84f71863deab3d",
+    "title": "UAE introduces Punch-In to simplify government procurement - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWNwSXp6emM1S3plN0NtTzR1Z1BhSm1fQlpDR3I1ckUxWnM5S2hhQUppMFVEM2s2ckNMNERSVmY0RVdMS01vMVZCMGFKV0wzS2lDV3p1Rk9FY25HZEJBSlMwWWdrQzFaSTdqcWZlX2pWa1dxSWY4eG9XVnVsQllmUjhjYkpFeU1FdVNVVEd1UkhSTXVzclVLY1dSajBnOFdiQ0dNb1BkR0NSREFp0gG_AUFVX3lxTE11LXFuS0NPOVN1RUQ4RFNNSGRTTUJxSGxYT0FBTnBqNGR3ZGwycHRVSlpYOThmN1hPSkhqT0JKazRwLVBQSlVrVHBHU21WMmw4TFByUVVBcUk4N282SGRhVTFkLUIyMm5UQXktaDZHNmpJTzNWY25qSGYwVURfYUZXLVBTMEhidFA0WjJsVzFiRWtSdHFtVVVRUWpyUS1XUmhOSVQ2aUNxS3NnMDNwNzdRTXNSTmt1ZXBZMzZ5b0tR?oc=5",
+    "summary": "UAE introduces Punch-In to simplify government procurement Gulf News",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-25T17:18:22+00:00",
+    "first_seen": "2026-12-28T15:42:08.646435+00:00",
+    "last_seen": "2026-12-28T15:42:08.646436+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "f67fcdd58dcbaa84": {
+    "id": "f67fcdd58dcbaa84",
+    "title_key": "0fff63923d5647a4",
+    "title": "Buying gold in Dubai in 2027: How much VAT can UAE tourists get back? - Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUHAtOVhrMDJkck1LQUk5anM1NDQtUUlyZTJtTEYxekNSQlo1M2V4TjgtZEJSS1ppVWpKc05GSFBOenVGeW1LbExKTEMyNHk3NVlVRkp3cUFSR3djLWNqaFg4T3ZsS0gzUlM4TnBRYnhLaWZmYkFNRzRWZkt1ZjNMb3FwZ3hrUzFXMGx4VXlKZWpVamVBMk5oRExaZURma21aWURYY2tvSFQ4Z0VzYlZ3S2RtWV9VdHfSAcoBQVVfeXFMTmJoejlHbC1ZenlfX1BtZUJOcWJiNloxQkprbkkxdk9FSERUb0FKc2NweU5HVjJUWExhRWh3YnpFMEVRZ1BWYmlfV3VpcEtFd1pjMF9SY3F1cl90ZnhkeUEwdjlfSnN3UTZ4c0tUOFp6TTBJc1BXNFdjQ0JRdFhtd190a19pM1VSSG1uc2xsSGJvOWMzT3JNSzV0bzVpYjZxTHJZemxYZjBqMTJ4Q1ZFRmNmeUNBQTVCMEZsUTdqUFhvSGJEaWJ6M0Qzdw?oc=5",
+    "summary": "Buying gold in Dubai in 2027: How much VAT can UAE tourists get back? Gulf News",
+    "source": "News — UAE Corporate Tax",
+    "authority": "news",
+    "categories": [
+      "VAT"
+    ],
+    "published": "2026-12-28T00:50:00+00:00",
+    "first_seen": "2026-12-28T15:42:08.646464+00:00",
+    "last_seen": "2026-12-28T15:42:10.432379+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "1860b316a9b6799b": {
+    "id": "1860b316a9b6799b",
+    "title_key": "820c6cc95d759f77",
+    "title": "UAE rolls out sweeping rule changes from January 1 2027 - Daily Voice Of Asia",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGNyd0tlazJkUXozMFdfdTk2WmJJS09tNGZEN05FVmMzbS1hbkdoLVlkaGdfb3ZTMmxER3V2QnpnZDNxWVZvMVhQbVYtU1dZOTVoYUhIVzFDaTVxV3lSYjRTVmpEbGx6Y1lxM3hyYWRVa1M0Vmw4dmxZaW05aXNrREdHWGd6QWdZX3M1bERtbw?oc=5",
+    "summary": "UAE rolls out sweeping rule changes from January 1 2027 Daily Voice Of Asia",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-26T04:42:45+00:00",
+    "first_seen": "2026-12-28T15:42:10.432421+00:00",
+    "last_seen": "2026-12-28T15:42:10.432423+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "640e685e9a1b1735": {
+    "id": "640e685e9a1b1735",
+    "title_key": "9b651887b1aa6250",
+    "title": "Buying Gold in Dubai This DSF: What 10 Grams Really Costs an Indian Visitor - Loktej English",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQk5talhWRGhKYnptaTktZHBfTEZPZ3J6Rmx0RFRBVzVTLUpoYkY4NWlmaDQ5U2cxRVE5TFhLNzBLTTFLRV9JTnlscHY5UFlKRlA3bG9xenVPVWxEMWlJbVNEX2psblhLbkU4eGFMdEtMaTBCMmRRUEE1YXRFNmhXdVZSVXdlWVVUMERuNDQySnVDcjJqNTRpWlVOYnZzUURwRjVmNDVWZEhEcTlfZ0k3ME0tNGY5Qzg?oc=5",
+    "summary": "Buying Gold in Dubai This DSF: What 10 Grams Really Costs an Indian Visitor Loktej English",
+    "source": "News — UAE VAT",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-24T10:30:30+00:00",
+    "first_seen": "2026-12-28T15:42:10.432463+00:00",
+    "last_seen": "2026-12-28T15:42:10.432465+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "45aa3229066cc846": {
+    "id": "45aa3229066cc846",
+    "title_key": "7c3cb8d97460ffb3",
+    "title": "UAE issues decision to amend e-invoicing system provisions - Zawya",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0FGMV9RS0xqX1Nod3dMU0pJMFhNZGZueS1hRllwMV9IY2JvSll2TURpWlE2Zl8xRHJCNVJ2SlZlV1Bacll2UzlPdnRtWnAtbndFZXJELUJVTWYwdTVWWHJSMm8xZEd6RVpOXzRvNHRMRmUxSVlSbHdyLXZBdUxRTnVZb1U5YXJyblFNQ1pkNDE4dHlHWm9VWmJfQmRiMUgt?oc=5",
+    "summary": "UAE issues decision to amend e-invoicing system provisions Zawya",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-12-22T03:00:00+00:00",
+    "first_seen": "2026-12-28T15:42:13.984291+00:00",
+    "last_seen": "2026-12-28T15:42:13.984294+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "f623e71515c0e4d8": {
+    "id": "f623e71515c0e4d8",
+    "title_key": "276602612ce76728",
+    "title": "UAE and Bahrain Tax Deadlines 2027: The Calendar for Businesses - EIN News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkV5NTJ0a2ZTMGNDUzExd2RrOXdRWkpOYzBNNHg2ZWhNS0pqWjNiWGZCb0xaX0VLRk93Q2owMVVBMWxGS0ppeXMwWTA3TW02bHlqUWM1QWlyQ3VmUUc5dWdwVWJheDNvcmZFeFFZaFp5RTZFcFVEY2JBc3ZYTWpzeVdXN1NINVI2VU5iMmxnUmROc0phRUV2eWlBdW1vQTAtZWlIc2xfOA?oc=5",
+    "summary": "UAE and Bahrain Tax Deadlines 2027: The Calendar for Businesses EIN News",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-24T15:48:00+00:00",
+    "first_seen": "2026-12-28T15:42:13.984327+00:00",
+    "last_seen": "2026-12-28T15:42:17.559506+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "904cbc27920bdecf": {
+    "id": "904cbc27920bdecf",
+    "title_key": "d1ed082940284dbd",
+    "title": "Clint Eastwood, Oscar-winning filmmaker and Hollywood star, dies aged 96 - Gulf Business",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDl2SUhWc3FoSEtmMHhic2hRT1NaeWdtdFVrbThIODBoRXFsRXpRalZ6VE9hVURYdndSX19qVTNxeHJ1eFVNRGdvMDVIVXh2VlZTS2REUjFHSmloSEl1S1RBUjNrdUVWTUd3ck5MYUtORnhUdkJ5bUlKeHdsaExmdURQUWtyVDd5WVZuNlg5Nl82QzBpTkxhbkFjcGx6di1fZUdZbWVPRmllSmtWSlE?oc=5",
+    "summary": "Clint Eastwood, Oscar-winning filmmaker and Hollywood star, dies aged 96 Gulf Business",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-23T06:48:00+00:00",
+    "first_seen": "2026-12-28T15:42:13.984357+00:00",
+    "last_seen": "2026-12-28T15:42:13.984359+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "0d9018bc14007067": {
+    "id": "0d9018bc14007067",
+    "title_key": "c472db14dc5d47e8",
+    "title": "Dubai New Year 2027: Metro timings, road closures and parking arrangements announced - Gulf Business",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTlXWW5fSUlGWWhsWUdxWmRMYXdvQXB4ZVJqUlZreWVmcHBVdVlBbmhvUEpveldiNzJMcUJuWkZNM2hSMXFNMFdobnJ4aFNzQWpNV1VvUlVxVmFZUjZSYXplQnY5ejV6ZTdLd2tpaDE2cE9IUE9UenJmenpTWkRYNkgyamJxYkxNbllDcWMtNGs4ZFlQcUpJbWl3el9fUS03MlpKM0txWWcyMnNQTktCTVB1R3NlTUdaZlBGNURwTQ?oc=5",
+    "summary": "Dubai New Year 2027: Metro timings, road closures and parking arrangements announced Gulf Business",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-23T06:01:33+00:00",
+    "first_seen": "2026-12-28T15:42:13.984400+00:00",
+    "last_seen": "2026-12-28T15:42:13.984401+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "41f6c5f48868ed90": {
+    "id": "41f6c5f48868ed90",
+    "title_key": "50d111973509727f",
+    "title": "Ministry of Finance issues decision to amend electronic invoicing system provisions to address specific business scenarios - UrduPoint",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObV9xTXB4SXZVeTFCU2ZwaE9jQVo2QlNPbWNDUVFERFZIR2JYVHVVNFhNdDg3WndZX0N2V0F0MGZYYWFGYkFzUzVYdEdtSU96Uzd6TkdaSzcycHVPSFF6WlpQdFBYQ0dTYlR4ZUxtOENMTXd4bDk2eVpmUkpjQ3h0WTRJcTQxZXdDd25jaG81STg0WVZfLS1nYWhDZ1hybWc?oc=5",
+    "summary": "Ministry of Finance issues decision to amend electronic invoicing system provisions to address specific business scenarios UrduPoint",
+    "source": "News — UAE E-Invoicing",
+    "authority": "news",
+    "categories": [
+      "E-Invoicing"
+    ],
+    "published": "2026-12-21T16:45:10+00:00",
+    "first_seen": "2026-12-28T15:42:13.984432+00:00",
+    "last_seen": "2026-12-28T15:42:13.984434+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "48b119f68872b403": {
+    "id": "48b119f68872b403",
+    "title_key": "ae3460066f0dfbac",
+    "title": "Federal Tax Authority organises awareness session in collaboration with the Emirates Research and Development Council - Zawya",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeS1relZKdGI1YVRBRXUzNWNvQzNzaTlGMHM5ZWI4VTNiRXVoc21tOXJmc0Q5Sy15YjdkbU1PSUJGS0ZHaE83ak5BRTdjT1NZQWZmMjR6RWxzZU81M3plOWR4eFN1WGFiMXhjNi11QnFiTWZVS3hzUEJKR1B0VzdJM0pqbFcxb0sxSEpnSHpaWS1Yd1ltVzNHS3ExMVVySmkzMndsRU1GTVR5andZNmNOQXpmMlFteEE1V2I4R0liRkF6RTdxLUgxcnVaLVJ2N1VpYUVDTmpjekc4ZFRpRlFDTHVmNzRtTkd2RzdxMUo4NDVlTFQ4c1kxaVJLNERKVmhJUnFBV0dtVUpQalZi?oc=5",
+    "summary": "Federal Tax Authority organises awareness session in collaboration with the Emirates Research and Development Council Zawya",
+    "source": "News — FTA Announcements",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-28T15:04:00+00:00",
+    "first_seen": "2026-12-28T15:42:17.559546+00:00",
+    "last_seen": "2026-12-28T15:42:17.559548+00:00",
+    "domain": "news.google.com",
+    "read": false,
+    "actioned": false
+  },
+  "18ff5d4faf32bf83": {
+    "id": "18ff5d4faf32bf83",
+    "title_key": "ad36650eda9974c0",
+    "title": "The Best Crypto Exchanges in UAE for 2026 - Bitcoin.com",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WZ0Q5Vy1RTlczSjhTNFhfcWxmNUY4azJkM2lVMEExVnVNa2lnaWIwZFk4dWwwWFNldDAySXl6UTV2ZXVWMTVFYUJBMkRQNFVkMnBocG9BcERWcHZqMTNjbG1JY29FUQ?oc=5",
+    "summary": "The Best Crypto Exchanges in UAE for 2026 Bitcoin.com",
+    "source": "News — FTA Announcements",
+    "authority": "news",
+    "categories": [
+      "Other"
+    ],
+    "published": "2026-12-22T00:45:01+00:00",
+    "first_seen": "2026-12-28T15:42:17.559585+00:00",
+    "last_seen": "2026-12-28T15:42:17.559586+00:00",
     "domain": "news.google.com",
     "read": false,
     "actioned": false
